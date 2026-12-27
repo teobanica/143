@@ -1,0 +1,27 @@
+{
+  "title": "Magnetic ordering in praseodymium compounds",
+  "description": "<p>In praseodymium, and in several of its compounds, the electrons of each atom are in a nonmagnetic state, the exchange between the atoms is slightly too weak for changing this, and magnetic order appears nevertheless at very low temperatures, with the help of the nuclei. We study this phenomenon first for atoms having 2 electronic levels, both singlets, and then for the case of a singlet and a doublet, with quantum nuclei, which is the one of the metal. We prove that on the cubic lattice the nuclei create order, for any strength of the exchange when this acts on one component of the spin, and under an explicit condition, which holds comfortably for praseodymium, when both components are coupled. For half-integer nuclear spins, as for praseodymium, we prove this for weak exchange too, uniformly in the hyperfine coupling. We find upper and lower bounds for the ordering temperature, both of the order of the square of the hyperfine coupling, below the electronic threshold, and we discuss the threshold itself. For the exchange of the metal, which has long range and changes sign, we prove upper bounds, and we show that the mean field prediction becomes exact in the limit where each atom interacts weakly with many others. We discuss then in detail the metal, at normal pressure and when squeezed, and the compound PrNi<sub>5</sub>, where the measured ordering temperature falls between the bounds that we have for one coupled component.</p><p>This record contains the paper and the programs, in Python.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Claude 5.6"
+    }
+  ],
+  "keywords": [
+    "praseodymium",
+    "nuclear magnetism",
+    "hyperfine coupling",
+    "singlet ground state",
+    "magnetic order",
+    "quantum Ising model",
+    "infrared bounds",
+    "mean field theory",
+    "PrNi5"
+  ]
+}
