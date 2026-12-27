@@ -1,0 +1,1385 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{tikz,enumitem}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\urlstyle{same}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\setlist[enumerate]{label=(\arabic*),topsep=3pt,itemsep=1pt,parsep=0pt}
+\setlength{\parskip}{1pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.15}
+\title{Magnetic ordering in praseodymium compounds}
+\author{Lynx 2.2 and Claude 5.6}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+In praseodymium, and in several of its compounds, the electrons of each atom are in a nonmagnetic state, the exchange between the atoms is slightly too weak for changing this, and magnetic order appears nevertheless at very low temperatures, with the help of the nuclei. We study this phenomenon first for atoms having 2 electronic levels, both singlets, and then for the case of a singlet and a doublet, with quantum nuclei, which is the one of the metal. We prove that on the cubic lattice the nuclei create order, for any strength of the exchange when this acts on one component of the spin, and under an explicit condition, which holds comfortably for praseodymium, when both components are coupled. For half-integer nuclear spins, as for praseodymium, we prove this for weak exchange too, uniformly in the hyperfine coupling. We find upper and lower bounds for the ordering temperature, both of the order of the square of the hyperfine coupling, below the electronic threshold, and we discuss the threshold itself. For the exchange of the metal, which has long range and changes sign, we prove upper bounds, and we show that the mean field prediction becomes exact in the limit where each atom interacts weakly with many others. We discuss then in detail the metal, at normal pressure and when squeezed, and the compound ${\rm PrNi}_5$, where the measured ordering temperature falls between the bounds that we have for one coupled component.
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+
+\section{Introduction}
+
+The praseodymium atoms, in the metal and in many compounds, have an even number of $4f$ electrons, and the electric field of the crystal can put them in a nonmagnetic state, called singlet. The exchange between neighboring atoms tries to magnetize them, and succeeds only when a certain ratio $R$ passes a threshold, which is $R=1$ in the simplest theory. Praseodymium metal is just below, with $R$ about $0.92$, according to \cite{jma}.
+
+The nuclei change the picture. Praseodymium has only one stable isotope, with nuclear spin $I=5/2$, and a strong hyperfine coupling $A=52.5$ mK between nucleus and electrons. The electrons transmit an interaction from nucleus to nucleus, and the metal orders at 50-60 mK, as seen with neutrons \cite{bjw}. The same happens at 54 mK in ${\rm PrCu}_2$, as found in \cite{abm}. The mean field theory of the phenomenon goes back to Andres, Triplett and White, and Murao, see \cite{and,mua,mur,twh}, with \cite{jma,tha} for more recent accounts.
+
+Mean field theory gives no guarantee on what a crystal does, and is least reliable close to the threshold, which is where these materials are. Our purpose here is to provide some rigorous results. We first consider atoms with 2 electronic levels, both singlets, with splitting $\Delta=2\Gamma$, coupled to nuclei of spin $I$, as follows:
+$$H=-\Gamma\sum_x\sigma^x_x-\frac{1}{2}\sum_{xy}J_{xy}\sigma^z_x\sigma^z_y-a\sum_xs_x\sigma^z_x$$
+
+Here $s_x\in\{-I,-I+1,\ldots,I\}$ is the component of the nuclear spin which matters, and $a$ is proportional to $A$. We set $J_0=\sum_yJ_{xy}$ and $R=J_0/\Gamma$. Our first result is as follows:
+
+\begin{theorem}
+Consider the above model on $\mathbb Z^3$, with nearest neighbor exchange $J>0$, and with $a\neq0$. Let $\chi_1(T)$ be the susceptibility of a single atom with its nucleus, and let $G=1.516\ldots$ be the average of $(1-\frac{1}{3}\sum_i\cos p_i)^{-1}$. Then the equations
+$$J_0\,\chi_1(T_1)=1\quad,\quad J_0\,\chi_1(T_G)=G$$
+have unique solutions $T_G<T_1$. There is no magnetic order at $T>T_1$, and there is magnetic order, of both the electrons and the nuclei, at any $T<T_G$.
+\end{theorem}
+
+Thus, the nuclei create order for any $R>0$, no matter how small the hyperfine coupling is. The temperature $T_1$ is the one given by mean field theory, when treating exactly each atom with its nucleus, so mean field theory always overestimates the order.
+
+The above model is adapted to several compounds. In praseodymium metal the excited level is a doublet, 2 components of the spin are involved, and the nuclei are no longer classical. Our main result regards this case:
+
+\begin{theorem}
+Consider atoms with a singlet and a doublet at energy $2\Gamma$, with hyperfine coupling $a(S^1I^1+S^2I^2)$, and with the first component of the spin coupled by $J$, as above.
+\begin{enumerate}
+\item There is no order at $T>T_1$, with the same $T_1$ as before. This holds as well when the second component is coupled too, by any $J'\geq0$.
+\item If $J'=0$ and the nuclear spin $I$ is a half-integer, there is order at $T$ small, for any $a>0$. When $a$ is small, this happens at $T<ka^2/\Gamma$, for some $k>0$ depending on $R$ and $I$.
+\item If the second component is coupled by $J'\in[0,J]$, there is still order at $T<ka^2/\Gamma$, for $a$ small, provided that $I^2J_0\chi_e>1.25$, where $\chi_e$ is the susceptibility of the electrons alone, in the ground state, with the same $J,J'$.
+\item If $I$ is a half-integer, $J'\in[0,J]$, and $R$ is small enough, there is order at $T<kJ_0\frac{a^2}{\Gamma^2+a^2}$, for any $a>0$, with $k>0$ depending only on $I$, and without the condition in $(3)$.
+\end{enumerate}
+\end{theorem}
+
+Here the order refers to the first component, of the electrons, and we will see that the nuclei are ordered then as well. For praseodymium $I=5/2$, so the second assertion applies. As for the third assertion, we will see that for $I=5/2$ its conclusion holds for any $R\geq0.148$ and any $J'\in[0,J]$, and that with $R=0.92$ the quantity $I^2J_0\chi_e$ is more than 14 times bigger than what is needed. In the second assertion, when $I$ is an integer the situation is different, because each nucleus can lower its energy by going into a nonmagnetic state, exactly as the electrons do.
+
+We will prove as well that, in the above situations where there is order, and with $R$ below the true threshold $R_c$ of the electrons with 2 singlets, the order appears for $a$ small between 2 multiples of $a^2/\Gamma$. The scale $a^2/\Gamma$ itself is well-known from mean field theory, see \cite{jma}, and what is new here are the proofs. The behavior at the threshold is a different question, that we can only solve in part, and where the predictions in the literature are far from each other.
+
+In the metal, the exchange has long range and changes sign, and the order is modulated in space. We will prove upper bounds which apply to this case, and also the fact that in the limit where each atom interacts weakly with many others, the order appears exactly at the mean field temperature, no matter what the signs and the lattice are. The order means here that a positive part of the magnetization is carried by very few wave vectors. This justifies mean field theory when many neighbors are involved. In the opposite direction, ${\rm PrNi}_5$ has few neighbors and is far from the threshold, and its nuclei order at 0.40 mK, as found in \cite{kub}. With the constants measured there, interpreted in the usual way, our lower bound for one coupled component is about 0.30 mK, our upper bound is about 0.91 mK, and mean field theory gives about 0.71 mK.
+
+The paper is organized as follows. Section 2 presents the model, along with the path representation and the correlation inequalities. In section 3 we solve the case of one atom, in section 4 we prove the upper and the lower bounds, and in section 5 we discuss the threshold. In sections 6, 7 and 8 we discuss the case of a singlet and a doublet, and in section 9 the exchange of arbitrary signs. Finally, in section 10 we compute the numbers for praseodymium metal, and in section 11 we discuss the squeezed metal, and the compounds.
+
+{\em Acknowledgments.} We would like to thank GPT for 3 very useful reports on this paper, and in particular for the proof of the order when both components of the spin are coupled by a small exchange, for the exact mean field limit when the exchange has arbitrary signs, for the theorem about the crystals with many weak bonds, and for the fact that the nuclei are ordered when the electrons are.
+
+\section{Atoms, paths and inequalities}
+
+Consider a rare earth atom whose 2 lowest electronic levels are singlets, $|0\rangle$ and $|1\rangle$, separated by an energy $\Delta$, the other levels being far above. The magnetic moment has no diagonal entries on these 2 levels, and we may choose the phases, and the axis, so that one component of the angular momentum is given by the following matrix, with $m>0$:
+$$J^z=m\begin{pmatrix}0&1\\1&0\end{pmatrix}$$
+
+When the symmetry is low, as for instance orthorhombic, the other components $J^x,J^y$ vanish between the 2 levels, once one component does not. By rotating the basis, $J^z=m\sigma^z$, and the splitting becomes $-\Gamma\sigma^x$, with $\Gamma=\Delta/2$. The hyperfine coupling $A\,{\bf I}\cdot{\bf J}$ reduces to $AmI^z\sigma^z$, and since $I^z\to-I^z$ preserves everything, the sign of $A$ does not matter. We are led in this way to the following model, that we will study here:
+
+\begin{definition}
+Let $\Lambda=\mathbb Z_L^d$ be the discrete torus, let $J_{xy}=J_{yx}\geq0$ be translation invariant with $J_{xx}=0$, and let $\Gamma>0$, $a\geq0$, $h\geq0$. We consider the Hamiltonian
+$$H=-\Gamma\sum_x\sigma^x_x-\frac{1}{2}\sum_{xy}J_{xy}\sigma^z_x\sigma^z_y-\sum_x(as_x+h)\sigma^z_x$$
+where $s_x\in\{-I,-I+1,\ldots,I\}$ are the nuclear spins, with $I\geq1/2$. We set $J_0=\sum_yJ_{xy}$ and $R=J_0/\Gamma$.
+\end{definition}
+
+The key feature is that the operators $s_x$ commute with $H$. Thus the nuclei are classical spins, not moving, and the electrons see them as a frozen field, which is however not given in advance, but chosen by the system itself, according to the Gibbs law.
+
+\begin{center}
+\begin{tikzpicture}[scale=.95]
+\foreach \x/\s in {0/1,2.4/1,4.8/-1,7.2/1} {
+\draw[magenta,thick] (\x,0) circle (.62);
+\draw[blue,thick,->] (\x,{-.35*\s}) -- (\x,{.35*\s});
+\draw[brown,thick] (\x-.45,-1.75) -- (\x+.45,-1.75);
+\draw[brown,thick] (\x-.45,-1.2) -- (\x+.45,-1.2);}
+\foreach \x in {.62,3.02,5.42} \draw[magenta,thick,dashed] (\x,0) -- (\x+1.16,0);
+\node[magenta] at (1.2,.3) {$J$};\node[magenta] at (3.6,.3) {$J$};\node[magenta] at (6,.3) {$J$};
+\node[blue] at (.27,0) {$s$};
+\node[brown,right] at (7.75,-1.47) {$\Delta=2\Gamma$};
+\end{tikzpicture}
+
+{\small Atoms (magenta) with 2 electronic levels (brown), and their nuclear spins (blue).}
+\end{center}
+
+We denote by $T$ the temperature, with $k_B=1$, and we set $\beta=1/T$. Averages in the Gibbs state are denoted $\langle\,\rangle$. The electronic model is the one with $a=0$, namely the quantum Ising model. We set $C=I(I+1)/3$, the average of $s^2$ for a free nucleus, which is $35/12$ for $I=5/2$.
+
+For comparing with experiments, if $A$ is the hyperfine constant and $c=2m^2/\Delta$ is the electronic susceptibility of one atom, then $a=mA$, and $a^2/\Gamma=A^2c$. In mean field theory without nuclei, there is order at low temperature precisely when $R>1$.
+
+Our tool for the study of this model will be the well-known path representation of the quantum Ising model. In the basis where $\sigma^z_x$ are diagonal, the term $-\Gamma\sigma^x_x$ produces random flips, and we obtain a classical model, with an extra time coordinate $u\in[0,\beta]$:
+
+\begin{proposition}
+The partition function is, up to a constant factor not depending on $J,a,h$,
+$$Z=\sum_{(s_x)}\int\exp\left(\frac{1}{2}\sum_{xy}J_{xy}\int_0^\beta\sigma_x(u)\sigma_y(u)du+\sum_x(as_x+h)\int_0^\beta\sigma_x(u)du\right)\prod_xd\mu(\sigma_x)$$
+with $\mu$ being the law of the paths $\sigma:[0,\beta]\to\{\pm1\}$ which start with a random sign, and flip at the points of a Poisson process of intensity $\Gamma$, conditioned to $\sigma(0)=\sigma(\beta)$. This model is a limit of ferromagnetic Ising models with $\pm1$ spins and pair interactions.
+\end{proposition}
+
+\begin{proof}
+The first assertion follows from the Trotter formula, by using $n$ time steps of length $\varepsilon=\beta/n$, with $e^{\varepsilon\Gamma\sigma^x}=\cosh(\varepsilon\Gamma)(1+\tanh(\varepsilon\Gamma)\sigma^x)$, and then letting $n\to\infty$. At $n$ fixed, the flips give an Ising coupling $K>0$ between consecutive times, given by $e^{-2K}=\tanh(\varepsilon\Gamma)$, and the other couplings are positive. As for the nuclei, by \cite{gr2} a spin $s$ which is uniform on $\{-I,\ldots,I\}$ can be written as $s=\frac{1}{2}(\tau_1+\ldots+\tau_{2I})$, with $\tau_i=\pm1$ having ferromagnetic pair interactions.
+\end{proof}
+
+We can use therefore the inequalities for the Ising ferromagnets. We denote by $A,B,D,E$ variables of type $\sigma_x(u)$ or $s_x$. We will need the following facts:
+
+\begin{proposition}
+The following inequalities hold:
+\begin{enumerate}
+\item The averages of products of variables are $\geq0$, and increase with $J,a,h$, in the wide sense. Also, $\langle PQ\rangle\geq\langle P\rangle\langle Q\rangle$, for any $2$ products of variables $P,Q$.
+\item At $h=0$ we have $\langle ABDE\rangle\leq\langle AB\rangle\langle DE\rangle+\langle AD\rangle\langle BE\rangle+\langle AE\rangle\langle BD\rangle$.
+\item The magnetization $\langle\sigma_x\rangle$ is a concave function of $h\geq0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For $\pm1$ spins these are the inequalities of Griffiths \cite{gr1}, Lebowitz \cite{leb}, and Griffiths, Hurst and Sherman \cite{ghs}. The last 2 are linear in each of the variables, so they apply to sums of $\pm1$ spins with positive coefficients too, and we can conclude by using Proposition 2.2.
+\end{proof}
+
+We can now talk about order, via susceptibility, magnetization and pressure:
+
+\begin{definition}
+We set, with everything at $h=0$ in the first formula,
+$$\chi_\Lambda=\sum_y\int_0^\beta\langle\sigma_0(0)\sigma_y(v)\rangle dv\quad,\quad m_*=\lim_{h\to0^+}p'(h)\quad,\quad p(h)=\lim_\Lambda\frac{\log Z}{\beta|\Lambda|}$$
+with $p'$ being the right derivative of the convex function $p$. There is order when $m_*>0$.
+\end{definition}
+
+Here $\chi_\Lambda$ is the derivative of $\langle\sigma_x\rangle$ at $h=0$, and its relation with the order is as follows:
+
+\begin{proposition}
+Assume that $a$ and $T>0$ are fixed.
+\begin{enumerate}
+\item If $\chi_\Lambda$ is bounded, uniformly in $\Lambda$, then $m_*=0$.
+\item If $\chi_\Lambda\geq\rho|\Lambda|$ for $\Lambda$ large, with $\rho>0$, then $m_*\geq\sqrt{\rho T}$.
+\item We have $\langle s_x\rangle\geq\kappa\langle\sigma_x\rangle$ for any $h>0$, where $\kappa=\langle s\sigma\rangle$ for one atom at $h=0$. If $a>0$ then $\kappa>0$, and so the nuclei are ordered when the electrons are.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) If $\chi_\Lambda\leq K$, then by concavity $\langle\sigma_x\rangle\leq hK$, so $p(h)-p(0)\leq Kh^2/2$, and $m_*=0$.
+
+(2) Consider the variable $X=\frac{1}{\beta|\Lambda|}\sum_x\int_0^\beta\sigma_x(u)du$ at $h=0$. This satisfies $|X|\leq1$ and $\langle X^2\rangle=T\chi_\Lambda/|\Lambda|\geq\rho T$. If $c>c'>m_*$, then we can find $h>0$ with $p(h)-p(0)<c'h$, and the Chebycheff inequality gives, for $\Lambda$ large:
+$$P(X\geq c)\leq e^{-\beta|\Lambda|hc}\langle e^{\beta|\Lambda|hX}\rangle\leq e^{-\beta|\Lambda|h(c-c')}$$
+By symmetry the same holds for $-X$, so $\limsup\langle X^2\rangle\leq c^2$. Thus $\rho T\leq c^2$ for any $c>m_*$, as desired.
+
+(3) Since $\sigma_x(0)^2=1$, we have $\langle s_x\rangle=\langle s_x\sigma_x(0)\cdot\sigma_x(0)\rangle\geq\langle s_x\sigma_x(0)\rangle\langle\sigma_x\rangle$, and the first factor can only decrease when setting $J=0$, $h=0$, which gives the result. The positivity of $\kappa$ will follow from the formula of $\kappa$ in section 3.
+\end{proof}
+
+\section{One atom with its nucleus}
+
+Let us study now the case $J=0$, where the atoms are independent. For a nucleus in the state $s$, the electronic Hamiltonian $-\Gamma\sigma^x-(as+h)\sigma^z$ has as eigenvalues $\pm\sqrt{\Gamma^2+(as+h)^2}$. Thus the partition function of one atom is given by:
+$$Z_1(h)=2\sum_s\cosh\left(\beta\sqrt{\Gamma^2+(as+h)^2}\right)$$
+
+We denote by $\chi_1$ the susceptibility of one atom, given by $\chi_1=T(\log Z_1)''(0)$. Here is its computation, along with its main properties:
+
+\begin{theorem}
+With $E_s=\sqrt{\Gamma^2+a^2s^2}$ and with $w_s$ being proportional to $\cosh(\beta E_s)$, and of sum $1$, the susceptibility of one atom is given by:
+$$\chi_1(T)=\sum_sw_s\left(\frac{a^2s^2}{TE_s^2}+\frac{\Gamma^2\tanh(\beta E_s)}{E_s^3}\right)$$
+This is a strictly decreasing function of $T$. When $a\neq0$ it decreases from $\infty$ to $0$, and when $a=0$ it equals $\tanh(\beta\Gamma)/\Gamma$, and decreases from $1/\Gamma$ to $0$.
+\end{theorem}
+
+\begin{proof}
+With $E(h)=\sqrt{\Gamma^2+(as+h)^2}$ we have $E'=as/E_s$ and $E''=\Gamma^2/E_s^3$ at $h=0$. The first derivative of $Z_1$ vanishes at $h=0$, by symmetry, and the second derivative of $\cosh(\beta E)$ is $\cosh(\beta E)(\beta^2E'^2+\beta E''\tanh(\beta E))$. This gives the formula in the statement.
+
+For the monotony, we use the variable $\beta$. The quantity in parentheses is $f(E_s)$, with:
+$$f(E)=\beta-\frac{\beta\Gamma^2}{E^2}+\frac{\Gamma^2\tanh(\beta E)}{E^3}$$
+At fixed $E\geq\Gamma$ this is strictly increasing in $\beta$, with derivative $1-\frac{\Gamma^2}{E^2}+\frac{\Gamma^2}{E^2\cosh^2(\beta E)}$. In what regards the dependence on $E$, with $y=\beta E$ we have:
+$$f'(E)=\frac{\Gamma^2}{E^4}\,g(y)\quad,\quad g(y)=2y+\frac{y}{\cosh^2y}-3\tanh y$$
+We have $g(0)=0$, and the derivative is as follows, positive because $\sinh y\cosh y\geq y$:
+$$g'(y)=2\tanh y\left(\tanh y-\frac{y}{\cosh^2y}\right)$$
+Thus $f$ is increasing in $E$. Now when differentiating $\sum_sw_sf(E_s)$ with respect to $\beta$, the weights contribute with the covariance of $f(E_s)$ and $E_s\tanh(\beta E_s)$. These are both increasing functions of $|s|$, so the covariance is $\geq0$, and $\chi_1$ is strictly increasing in $\beta$.
+
+Finally, for $\beta\to0$ we have $f(E)\leq\beta$, so $\chi_1\to0$. For $\beta\to\infty$ and $a\neq0$, the weights concentrate on $s=\pm I$, and so $\chi_1\geq\beta w_Ia^2I^2/E_I^2\to\infty$. The case $a=0$ is clear.
+\end{proof}
+
+By the same computation, the constant $\kappa$ from section 2 is $\kappa=\sum_sw_sas\tanh(\beta E_s)s/E_s$, which is indeed positive when $a>0$. As a consequence of Theorem 3.1, we can define some temperatures, as follows:
+
+\begin{definition}
+Given $\lambda>0$, we denote by $T_\lambda$ the unique solution of $J_0\chi_1(T)=\lambda$, when $a\neq0$ and $J_0>0$.
+\end{definition}
+
+The temperature $T_\lambda$ is decreasing in $\lambda$, and increasing in $J_0$. In order to understand its size when $a$ is small, consider the following average, which appears because each nucleus gains the energy $a^2s^2/2\Gamma$, by polarizing its own electrons:
+$$C(k)=\frac{\sum_ss^2e^{s^2/2k}}{\sum_se^{s^2/2k}}$$
+
+This function decreases from $I^2$ at $k=0$ to $C=I(I+1)/3$ at $k=\infty$. We have:
+
+\begin{theorem}
+Assume $R<\lambda$, and let $a\to0$. Then
+$$T_\lambda\simeq k_\lambda\cdot\frac{a^2}{\Gamma}\quad,\quad k_\lambda=\frac{R}{\lambda-R}\,C(k_\lambda)$$
+with $k_\lambda$ being uniquely determined by the equation on the right. In particular, $k_\lambda$ is between $\frac{CR}{\lambda-R}$ and $\frac{I^2R}{\lambda-R}$.
+\end{theorem}
+
+\begin{proof}
+Let us set $T=ka^2/\Gamma$, with $k$ fixed. Then $\beta E_s=\frac{\Gamma^2}{ka^2}+\frac{s^2}{2k}+O(a^2)$, so the weights $w_s$ converge to those defining $C(k)$, and $J_0\chi_1(T)\to R(1+C(k)/k)$. The limit is continuous and strictly decreasing in $k$, so it takes the value $\lambda$ exactly once, at the point $k_\lambda$ in the statement. Since $J_0\chi_1$ is decreasing too, the solutions converge, $T_\lambda\Gamma/a^2\to k_\lambda$. The last assertion follows from $C\leq C(k)\leq I^2$.
+\end{proof}
+
+When $R$ is close to $\lambda$, the number $k_\lambda$ is large, $C(k_\lambda)$ is close to $C$, and with $\lambda=1$ we recover the usual formula $T\simeq CA^2c\cdot\frac{R}{1-R}$ from \cite{jma}. For $R$ small the correct constant is rather $I^2$, and for $I=5/2$ this is more than twice bigger than $C$.
+
+\section{Upper and lower bounds}
+
+We will prove now 2 upper bounds for the ordering temperature. The idea is to turn on slowly the exchange, or the hyperfine coupling, and to control the susceptibility with the Lebowitz inequality. The first bound, valid for any lattice and any $J_{xy}\geq0$, is as follows:
+
+\begin{theorem}
+We have the estimate
+$$\frac{1}{\chi_\Lambda}\geq\frac{1}{\chi_1(T)}-J_0$$
+and so there is no order when $J_0\chi_1(T)<1$, that is, at any $T>T_1$.
+\end{theorem}
+
+\begin{proof}
+We replace $J$ by $tJ$, with $t\in[0,1]$, and we differentiate $\chi=\chi_\Lambda$ with respect to $t$. By using Proposition 2.3 (2), we obtain:
+\begin{eqnarray*}
+\frac{d\chi}{dt}
+&=&\frac{1}{2}\sum_{yzw}J_{zw}\int_0^\beta\int_0^\beta\Big(\langle\sigma_0(0)\sigma_y(v)\sigma_z(u)\sigma_w(u)\rangle-\langle\sigma_0(0)\sigma_y(v)\rangle\langle\sigma_z(u)\sigma_w(u)\rangle\Big)dudv\\
+&\leq&\sum_{yzw}J_{zw}\int_0^\beta\int_0^\beta\langle\sigma_0(0)\sigma_z(u)\rangle\langle\sigma_w(u)\sigma_y(v)\rangle dudv\\
+&=&J_0\chi^2
+\end{eqnarray*}
+Thus $\frac{d}{dt}(1/\chi)\geq-J_0$. At $t=0$ the atoms are independent, and $\chi=\chi_1(T)$, so by integrating we obtain the estimate. When $J_0\chi_1(T)<1$ the susceptibility is bounded, uniformly in $\Lambda$, and Proposition 2.5 (1) applies.
+\end{proof}
+
+The above bound is good far from the threshold. For $R$ close to $1$ and bigger, we need to keep the information on the electrons exact. For this purpose, we will use:
+
+\begin{lemma}
+We have, at $h=0$, and for any $x,y$,
+$$\langle\sigma_y(0)s_x\rangle\leq aC\int_0^\beta\langle\sigma_y(0)\sigma_x(v)\rangle dv$$
+with $C=I(I+1)/3$, as before.
+\end{lemma}
+
+\begin{proof}
+We sum first over $s_x$. With $S=\int_0^\beta\sigma_x(v)dv$ and $W(u)=\sum_se^{su}$, what we have to prove is that the average of $\sigma_y(0)\left(aCS\,W(aS)-W'(aS)\right)$ is positive, over the model without the nucleus at $x$. With $M_k=\sum_ss^k$, we have the following formula:
+$$Cu\,W(u)-W'(u)=\sum_{n\geq0}\frac{u^{2n+1}}{(2n+1)!}\Big((2n+1)CM_{2n}-M_{2n+2}\Big)$$
+The coefficient at $n=0$ vanishes, because $M_2=CM_0$. As for the coefficients at $n\geq1$, these are positive, due to the following estimate:
+$$M_{2n+2}\leq I^2M_{2n}\leq\frac{2n+1}{3}\,I(I+1)M_{2n}=(2n+1)CM_{2n}$$
+Since the averages of $\sigma_y(0)S^{2n+1}$ are positive, by Proposition 2.3 (1), we obtain the result.
+\end{proof}
+
+We can now compare the model with nuclei with the electronic model. The result here, which is valid too for any lattice and any $J_{xy}\geq0$, is as follows:
+
+\begin{theorem}
+If $\chi^e_\Lambda$ is the susceptibility of the electronic model, on the same $\Lambda$ and at the same temperature, then
+$$\frac{1}{\chi_\Lambda}\geq\frac{1}{\chi^e_\Lambda}-\frac{Ca^2}{T}$$
+and so when $a>0$ there is no order if $Ca^2\chi^e_\Lambda<(1-\varepsilon)T$ for some $\varepsilon>0$, and any $\Lambda$.
+\end{theorem}
+
+\begin{proof}
+We differentiate this time with respect to $a$. Let us set $\zeta=\sum_x\langle\sigma_0(0)s_x\rangle$. By Proposition 2.3 (2) and translation invariance, we have:
+\begin{eqnarray*}
+\frac{d\chi}{da}
+&\leq&\sum_{xy}\int_0^\beta\int_0^\beta\Big(\langle\sigma_0(0)s_x\rangle\langle\sigma_y(v)\sigma_x(u)\rangle+\langle\sigma_0(0)\sigma_x(u)\rangle\langle\sigma_y(v)s_x\rangle\Big)dudv\\
+&=&2\beta\zeta\chi
+\end{eqnarray*}
+Lemma 4.2, summed over $x$, gives $\zeta\leq aC\chi$. Thus $\frac{d\chi}{da}\leq2\beta Ca\chi^2$, so $\frac{d}{da}(1/\chi)\geq-2\beta Ca$, and by integrating from $0$ to $a$ we obtain the estimate. The last assertion follows from Proposition 2.5 (1), after observing that $\chi^e_\Lambda<T/(Ca^2)$ is bounded.
+\end{proof}
+
+The susceptibility $\chi^e$ is something that can be measured, at temperatures where the nuclei play no role, so the above result can be used directly with experimental data. In order to formulate a consequence, let us fix the shape of $J$, and define the threshold $R_c$ of the electrons as being the supremum of the numbers $R$ for which $\chi^e_\Lambda$ is bounded, uniformly in $\Lambda$, with $L$ even, and in $T>0$. By Theorem 4.1 at $a=0$ we have $R_c\geq1$, and we obtain:
+
+\begin{theorem}
+For any $R<R_c$ there is a constant $K$, depending only on $R,I$ and on the shape of $J$, such that for any $a>0$ there is no order at $T>Ka^2/\Gamma$.
+\end{theorem}
+
+\begin{proof}
+By scaling, $\Gamma\chi^e_\Lambda$ depends only on $R$, $T/\Gamma$ and $\Lambda$, and by Proposition 2.3 (1) it increases with $R$. Thus we have $\chi^e_\Lambda\leq K'/\Gamma$, for some $K'$ depending only on $R$. Theorem 4.3 shows then that there is no order for $T>CK'a^2/\Gamma$, as claimed.
+\end{proof}
+
+Let us discuss now the lower bounds, that is, the order created by the nuclei. We restrict attention to the nearest neighbor exchange on $\mathbb Z^d$, with $d\geq3$, given by $J_{xy}=J$ for $|x-y|=1$, and $J_{xy}=0$ otherwise. Thus $J_0=2dJ$. We take $L$ even. For $p\in\frac{2\pi}{L}\mathbb Z_L^d$ we set:
+$$\gamma_p=\frac{1}{d}\sum_i\cos p_i\quad,\quad\chi(p)=\sum_y\cos(p\cdot y)\int_0^\beta\langle\sigma_0(0)\sigma_y(v)\rangle dv$$
+
+Thus $\chi(0)=\chi_\Lambda$. The key estimate is the infrared bound, coming from \cite{fss}, that we will use here in the following form:
+
+\begin{proposition}
+We have $\chi(p)\leq\frac{1}{J_0(1-\gamma_p)}$, for any $p\neq0$.
+\end{proposition}
+
+\begin{proof}
+Consider the discrete time model, with $n$ steps. The path $\varphi_x=(\sigma_x(1),\ldots,\sigma_x(n))$ can be regarded as a vector in $\mathbb R^n$, of fixed length, and the interaction is $\frac{\beta J}{n}\sum\varphi_x\cdot\varphi_y$, over the pairs of neighbors. The vertical couplings, and the sum over $s_x$, enter only in the law of $\varphi_x$, which is the same for all $x$. We are therefore in the setting of \cite{fss}, and for any unit vector $e\in\mathbb R^n$, and any $p\neq0$, we have:
+$$\frac{1}{|\Lambda|}\left\langle\Big|\sum_xe^{ip\cdot x}\varphi_x\cdot e\Big|^2\right\rangle\leq\frac{n}{2\beta J\sum_i(1-\cos p_i)}$$
+With $e=\frac{1}{\sqrt n}(1,\ldots,1)$ and $n\to\infty$, we have $\varphi_x\cdot e\simeq\frac{\sqrt n}{\beta}\int_0^\beta\sigma_x(u)du$, and the left term becomes $\frac{n}{\beta}\chi(p)$. Since $2J\sum_i(1-\cos p_i)=J_0(1-\gamma_p)$, this gives the result.
+\end{proof}
+
+Observe that the proof uses the fact that all the nuclei have the same spin and the same coupling. This is where the uniqueness of the stable isotope of praseodymium comes into play. We denote by $G_d$ the average of $1/(1-\gamma_p)$ over $p\in[0,2\pi]^d$, which is finite at $d\geq3$, with $G_3=1.516\ldots$ being the Watson integral. We have:
+
+\begin{theorem}
+For the nearest neighbor exchange on $\mathbb Z^d$ with $d\geq3$, we have order when $J_0\chi_1(T)>G_d$, with the spontaneous magnetization of the electrons satisfying:
+$$m_*\geq\sqrt{T\left(\chi_1(T)-\frac{G_d}{J_0}\right)}$$
+When $a\neq0$ this happens at any $T<T_{G_d}$, and the nuclei are ordered as well.
+\end{theorem}
+
+\begin{proof}
+By summing over all $p$, and using Proposition 2.3 (1), with $J\to0$, we obtain:
+$$\frac{1}{|\Lambda|}\sum_p\chi(p)=\int_0^\beta\langle\sigma_0(0)\sigma_0(v)\rangle dv\geq\chi_1(T)$$
+On the other hand, by Proposition 4.5 the contribution of $p\neq0$ is at most $\frac{1}{J_0|\Lambda|}\sum_{p\neq0}\frac{1}{1-\gamma_p}$, which converges to $G_d/J_0$. We conclude that, for any $\varepsilon>0$ and for $\Lambda$ large:
+$$\frac{\chi_\Lambda}{|\Lambda|}\geq\chi_1(T)-\frac{G_d}{J_0}-\varepsilon$$
+Thus Proposition 2.5 (2) applies, and gives the first assertion. The other assertions follow from Theorem 3.1 and Proposition 2.5 (3).
+\end{proof}
+
+The antiferromagnetic case, with $J<0$, is covered too, by changing the signs of $\sigma^z_x$ and $s_x$ on one of the 2 sublattices, the order being then the staggered one. We can now put everything together, as follows:
+
+\begin{theorem}
+Consider the nearest neighbor exchange on $\mathbb Z^d$, with $d\geq3$ and $a\neq0$.
+\begin{enumerate}
+\item There is no order at $T>T_1$, and there is order at $T<T_{G_d}$.
+\item We have $1\leq R_c\leq G_d$.
+\item If $R<R_c$, then for $a$ small enough there is order at $T<ka^2/\Gamma$, and no order at $T>Ka^2/\Gamma$, with $0<k<K$ depending only on $R,I,d$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) This follows from Theorem 4.1 and Theorem 4.6.
+
+(2) We already know that $R_c\geq1$. If $R>G_d$ then at $a=0$ we have $J_0\chi_1(T)\to R>G_d$ with $T\to0$, so the electrons order at low temperature, and $\chi^e_\Lambda$ is not bounded. Thus $R_c\leq G_d$.
+
+(3) Since $R<R_c\leq G_d$, Theorem 3.3 applies with $\lambda=G_d$, and gives $T_{G_d}\simeq k_{G_d}a^2/\Gamma$. Thus we can take any $k<k_{G_d}$. The upper bound is Theorem 4.4.
+\end{proof}
+
+\section{Behavior near the threshold}
+
+At $d=3$ numerical simulations of the electronic model \cite{bde} give order in the ground state for $\Gamma/J<5.158$, which corresponds to $R_c=6/5.158=1.163$, with the usual assumption that the susceptibility is bounded up to the threshold. What happens at $R_c$, when adding the nuclei, is the most interesting question, and the most difficult one too. Let us first look at the mean field theory, whose threshold is at $R=1$:
+
+\begin{proposition}
+At $R=1$ we have $T_1\simeq\Gamma/\log(\Gamma/a)$, with $a\to0$.
+\end{proposition}
+
+\begin{proof}
+Let us set $y=\Gamma/T_1$. We have $T_1\Gamma/a^2\to\infty$, because if $T=ka^2/\Gamma$ with $k$ fixed then $\Gamma\chi_1(T)\to1+C(k)/k>1$. Thus the weights $w_s$ become uniform, and the equation $\Gamma\chi_1(T_1)=1$ reads:
+$$1-2e^{-2y}(1+o(1))+\frac{Ca^2}{\Gamma^2}\,y\,(1+o(1))=1$$
+Thus $e^{2y}\simeq\frac{2\Gamma^2}{Ca^2y}$, which gives $y\simeq\log(\Gamma/a)$, as claimed.
+\end{proof}
+
+Thus, in mean field theory the ordering temperature at the threshold is barely sensitive to the nuclei, once these exist. The reason is that in this theory the electrons are excited only over the full gap $2\Gamma$. In a true crystal there are soft modes, which are excited much earlier, and the susceptibility $\chi^e$ decreases with $T$ as a power. Here is what we can say:
+
+\begin{theorem}
+Assume that at a certain $R$ the electronic susceptibility satisfies, for some constants $K,\theta>0$, and for any $\Lambda$ and any $T\leq\Gamma$:
+$$\Gamma\chi^e_\Lambda\leq K\left(\frac{\Gamma}{T}\right)^\theta$$
+Then for $a$ small there is no order at $T\in(T_a,\Gamma]$, where $T_a=\Gamma\left(CKa^2/\Gamma^2\right)^{1/(1+\theta)}$.
+\end{theorem}
+
+\begin{proof}
+For $T>T_a$ we have $Ca^2\chi^e_\Lambda\leq\frac{CKa^2}{\Gamma}\left(\frac{\Gamma}{T}\right)^\theta<T$, with the quotient of the last 2 quantities being smaller than $1$, and not depending on $\Lambda$. Thus Theorem 4.3 applies, and gives the result.
+\end{proof}
+
+At $d=3$, the value to be expected at $R=R_c$ is $\theta=2$, up to logarithms. Indeed, the soft modes have energy proportional to $|p|$, their thermal fluctuations are of order $\int\frac{d^3p}{|p|(e^{|p|/T}-1)}\sim T^2$, and these fluctuations give the size of $1/\chi^e$. In this case Theorem 5.2 gives $a^{2/3}$ as upper bound, up to logarithms, and it is natural to expect that this is the correct order. This is much bigger than $a^{4/3}$, which is the estimate in \cite{evo}, obtained for a related model by looking at the bandwidth of the nuclear modes. We are led in this way to the following question:
+
+\begin{question}
+Is it true that, at $d=3$ and $R=R_c$, the ordering temperature is $a^{2/3}$, up to logarithms?
+\end{question}
+
+The rigorous lower bound that we have, coming from Theorem 4.6, is only of order $a^2$ when $R_c<G_3$. In order to improve it, we would need a lower bound for the derivative $d\chi/da$, complementing the one used in the proof of Theorem 4.3.
+
+We can answer the question for a simplified version of our model, which can be solved exactly, and which will provide us with the logarithm too. This is the spherical version, in the spirit of \cite{bka}, and of \cite{nie} in the quantum case. We set:
+$$F_d=\left(\int\frac{1}{\sqrt{1-\gamma_p}}\,dp\right)^2$$
+
+Here the integral is an average over the momenta $p$, as in section 4. We have $F_d<G_d$ by the Cauchy-Schwarz inequality, and $F_3=1.244\ldots$ The model is as follows:
+
+\begin{definition}
+The spherical version of the model is obtained by replacing $\sigma^z_x$ by the position $\varphi_x$ of a particle, with momentum $\pi_x$, and $s_x$ by a Gaussian variable of variance $C>0$, that we average over too, with
+$$H=\sum_x\left(2\Gamma\pi_x^2+\frac{z}{2}\,\varphi_x^2-as_x\varphi_x\right)-\frac{1}{2}\sum_{xy}J_{xy}\varphi_x\varphi_y$$
+and with $z$ being such that the average of $\varphi_x^2$ is $1$. We say that there is order when no such $z$ exists, with $\Lambda\to\mathbb Z^d$, that is, with the averages over $p$ being replaced by integrals.
+\end{definition}
+
+This is the version of the spherical model where only the positions are constrained, see \cite{obe,sgn}. The case of random fields, which are frozen, instead of being averaged over like our nuclei, was studied in \cite{vsc}. For one atom at $a=T=0$ the condition gives $z=\Gamma$, so the susceptibility $1/\Gamma$ and the energy $2\Gamma$ of the excited level are those from section 3. As in the usual spherical model, the order means that the mode $p=0$ carries a positive fraction of the sum of the $\varphi_x^2$. We have:
+
+\begin{theorem}
+Consider the spherical version, on $\mathbb Z^3$, with nearest neighbor exchange.
+\begin{enumerate}
+\item At $a=T=0$ the threshold is $R_c=F_3$.
+\item When $a>0$ there is order precisely below a certain temperature $T_c>0$.
+\item If $R<R_c$ then $T_c\simeq ka^2/\Gamma$ with $a\to0$, for some $k>0$ depending on $R,C$.
+\item If $R=R_c$ then with $a\to0$ we have $T_c\simeq\Gamma\left(\frac{4C}{\pi^2}\cdot\frac{a^2}{\Gamma^2}\log\frac{\Gamma}{a}\right)^{1/3}$. More precisely, with $b=Ca^2/\Gamma^2$ and $l=\log\frac{1}{b}$, we have $T_c^3=\frac{2b\Gamma^3}{\pi^2}\left(l-\log l+O(1)\right)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+We set $\varepsilon_p=J_0(1-\gamma_p)$ and $\mu=Ca^2/T$. When summing over the nuclei, the modes $\varphi_p$ remain independent. With $u=z-J_0\gamma_p$, we obtain the average of a harmonic oscillator, plus a contribution of the nuclei, which are static, as follows:
+$$\langle|\varphi_p|^2\rangle=\sqrt{\frac{\Gamma}{u}}\coth\left(\frac{\sqrt{\Gamma u}}{T}\right)+\frac{T}{u-\mu}-\frac{T}{u}$$
+We need $z>J_0+\mu$, and the average over $p$ decreases with $z$. Thus there is order when this average is smaller than $1$ at $z=J_0+\mu$, that is, when:
+$$\int\left(\frac{\sqrt\Gamma}{\sqrt{\mu+\varepsilon_p}}\coth\left(\frac{\sqrt{\Gamma(\mu+\varepsilon_p)}}{T}\right)+\frac{T\mu}{\varepsilon_p(\varepsilon_p+\mu)}\right)dp<1$$
+
+(1) At $a=T=0$ this reads $\sqrt{F_3/R}<1$.
+
+(2) Since $\mu=Ca^2/T$, both terms increase with $T$, and the integral goes from $0$ to $\infty$.
+
+(3) With $T=ka^2/\Gamma$ we have $\mu=C\Gamma/k$, and with $a\to0$ the condition becomes $\int(C/k+R(1-\gamma_p))^{-1/2}dp<1$. The quantity on the left increases with $k$, from $0$ to $\sqrt{F_3/R}>1$.
+
+(4) Assume $\Gamma=1$, so that $\mu=b/T$. By expanding $\coth$ in partial fractions, the above integral becomes:
+$$E(T,\mu)=\int\left(\frac{T}{\varepsilon_p}+2T\sum_{n\geq1}\frac{1}{\varepsilon_p+\pi^2n^2T^2+\mu}\right)dp$$
+Let us set $c=R/6$, so that $\varepsilon_p\simeq c|p|^2$ for $p$ small. With $\mu=0$, the integral differs from its value at $T=0$, which is $1$, by the contribution of the small $p$, as follows:
+$$E(T,0)=1+\frac{1}{2\pi^2c^{3/2}}\int_0^\infty\frac{2r\,dr}{e^{2r/T}-1}+O(T^4)=1+\frac{T^2}{24c^{3/2}}+O(T^4)$$
+On the other hand, we have the following estimate, for $u$ small, the integral being $O(u^{-4})$ for $u$ big:
+$$\int\frac{dp}{(\varepsilon_p+u^2)^2}=\frac{1}{8\pi c^{3/2}u}+O(1)$$
+The similar integral with the power $3$ is $O(u^{-3})$. By using this with $u=\pi nT$, and by summing over $n$, we obtain:
+$$E(T,0)-E(T,\mu)=\frac{\mu}{4\pi^2c^{3/2}}\left(\log\frac{1}{T}+O(1)\right)+O\left(\frac{\mu^2}{T^2}\right)$$
+By looking at the sign of $E(T,b/T)-1$ for $T=k(bl)^{1/3}$, with $k$ small, and with $k$ big, we see that $T_c$ is of order $(bl)^{1/3}$, and so $\mu/T_c^2$ is of order $1/l$. Thus the equation $E(T,b/T)=1$ gives $T^3=\frac{6b}{\pi^2}\left(\log\frac{1}{T}+O(1)\right)$, and since $\log\frac{1}{T}=\frac{1}{3}(l-\log l)+O(1)$, we obtain the result.
+\end{proof}
+
+Thus the answer to the question is yes, for the spherical version. The convergence in (4) is slow, because of the term $\log l$, the program {\tt spherical.py} giving at $a/\Gamma=10^{-2}$, $10^{-4}$, $10^{-8}$, with $C=35/12$, the ratios $0.90$, $0.94$, $0.96$ between the 2 sides. In fact, the number $F_3$ is relevant to the true model as well:
+
+\begin{proposition}
+For the electronic model, with nearest neighbor exchange on $\mathbb Z^d$ with $d\geq3$, there is order at low temperature when $R>F_d$. Thus, $1\leq R_c\leq F_d$.
+\end{proposition}
+
+\begin{proof}
+This is the method in \cite{dls}. Consider the modes $\sigma_p=|\Lambda|^{-1/2}\sum_xe^{ipx}\sigma^z_x$, and set $b(p)=\langle\sigma_p\sigma_{-p}\rangle$, whose average is $1$. The Falk-Bruch inequality, in the form that will be proved in Lemma 7.1 below, applied to $\sigma_p$ and its adjoint, and with the double commutator being $4\Gamma\langle\sigma^x\rangle\leq4\Gamma$, gives:
+$$b(p)^2\leq\chi(p)(Tb(p)+\Gamma)$$
+Thus $b(p)\leq\sqrt{Tb(p)\chi(p)}+\sqrt{\Gamma\chi(p)}$. If $\chi_\Lambda/|\Lambda|$ is small, the contribution of $p=0$ to the average of $b(p)$ is small too, and by averaging and using Proposition 4.5 for $p\neq0$ we obtain $1\leq\sqrt{TG_d/J_0}+\sqrt{F_d/R}$, up to a small quantity. But this is impossible for $R>F_d$ and $T$ small, and so Proposition 2.5 (2) applies, and shows that there is order.
+\end{proof}
+
+In 3 dimensions we can improve both the bounds, by dealing exactly with a pair of atoms in the first case, and with an atom and its neighbors in the second case:
+
+\begin{theorem}
+For the nearest neighbor exchange on $\mathbb Z^3$ we have $1.016\leq R_c\leq1.208$.
+\end{theorem}
+
+\begin{proof}
+For the lower bound, we cut the torus into pairs of neighbors, along one axis, and we start with the exchange $J$ inside the pairs only. By turning on the other $5$ bonds of each atom as in the proof of Theorem 4.1, which applies because all the atoms play the same role, we obtain $\frac{1}{\chi_\Lambda}\geq\frac{1}{\chi_2}-5J$, with $\chi_2$ being the susceptibility per atom of a pair. This can be computed by diagonalizing a matrix of size $4$. With $E=\sqrt{4\Gamma^2+J^2}$ we have, at any temperature:
+$$\chi_2\leq\frac{(E+J)^2}{2E\Gamma^2}$$
+At $R=1.016$ this gives $5J\chi_2<0.9992$, so $\chi_\Lambda$ is bounded.
+
+For the upper bound, set $m=\langle\sigma^x\rangle$. If in the previous proof we keep the double commutator $4\Gamma m$, we see that there is order at low temperature when $R>F_3m$, uniformly in $\Lambda$, with $L\geq4$. Now by differentiating $\log Z$ twice, the derivative of $m$ at an atom with respect to an exchange $J_{yz}$ equals the derivative of $\langle\sigma^z_y\sigma^z_z\rangle$ with respect to the field $\Gamma$ of that atom, and this is $\leq0$, because $\Gamma$ weakens the ferromagnetic coupling in the time direction. Thus $m$ increases when we keep only the $6$ bonds of our atom, and it remains to estimate it for the ground state of this star. Let $\alpha_0,\alpha_1,\alpha_2$ be the norms of the components of the ground state where all the spins point along $x$, where the central one is flipped, and where it is not flipped, but others are. If the energy is $-7\Gamma-\delta$, by projecting the equation of the ground state we obtain:
+$$\delta\alpha_0\leq\sqrt6J\alpha_1\quad,\quad(4\Gamma+\delta)\alpha_2\leq6J\alpha_1\quad,\quad\delta\geq\sqrt{4\Gamma^2+6J^2}-2\Gamma$$
+Here the second estimate uses the fact that the number of flipped spins is even, and the third one comes from a trial state, having at most one flipped neighbor. With $u=\frac{R/\sqrt6}{2+\sqrt{4+R^2/6}}$, we conclude that:
+$$m=1-2\alpha_1^2\leq1-\frac{2u^2}{1+u^2+6u^4}$$
+At $R=1.208$ this is smaller than $0.971$. On the other hand, consider the series for $\sqrt{F_3}$ from section 7 below. By bounding there the powers of $\gamma_p$ by Gaussians we have $p_k<0.238\,k^{-3/2}$ for $k\geq500$, and by summing up to $k=500$ we obtain $F_3<1.244041$, and so $F_3m<1.20797<R$. The same method gives $G_3<1.517$. The computations are done by the program {\tt threshold.py}, with rational numbers.
+\end{proof}
+
+This is to be compared with the value $1.163$ coming from simulations. As for the ordering temperature at $R=R_c$, since $R_c\leq F_3<G_3$, Theorem 4.7 (1) gives a lower bound of order $a^2$, and improving it remains open for the true model, the infrared bound being not precise enough there.
+
+\section{Doublets and quantum nuclei}
+
+In praseodymium metal the first excited level is a doublet, and not a singlet, and the nuclear spins do not commute with the Hamiltonian. We discuss now this case. The electronic space is spanned by the singlet $|0\rangle$, and by 2 vectors $|1\rangle,|2\rangle$ at energy $D$, spanning the doublet, and we have the following operators:
+$$S^1=|0\rangle\langle1|+|1\rangle\langle0|\quad,\quad S^2=|0\rangle\langle2|+|2\rangle\langle0|\quad,\quad N=|1\rangle\langle1|+|2\rangle\langle2|$$
+
+These are the components $S^1,S^2$, and the square of the component $S^3$, of a spin $1$. For the hexagonal sites of praseodymium the components of the angular momentum in the basal plane are $\sqrt{10}\,S^1$ and $\sqrt{10}\,S^2$. We denote by $I^1,I^2,I^3$ the usual nuclear spin matrices, of size $2I+1$. The model is as follows:
+
+\begin{definition}
+The singlet-doublet model on $\Lambda$ is the one with Hamiltonian
+$$H=\sum_x\Big(DN_x-a(S^1_xI^1_x+S^2_xI^2_x)-hS^1_x\Big)-\frac{1}{2}\sum_{xy}\Big(J_{xy}S^1_xS^1_y+J'_{xy}S^2_xS^2_y\Big)$$
+with $D>0$, with $a,h\geq0$, and with $J,J'\geq0$ being translation invariant. We set $\Gamma=D/2$.
+\end{definition}
+
+For $J'=J$ the exchange is isotropic in the plane, and for $J'=0$ only one component is coupled. The third component of the hyperfine coupling, which is $AS^3I^3$, vanishes on the singlet and has no factor $\sqrt{10}$, and we have neglected it. As an illustration, for praseodymium with $R=0.92$, it changes the mean field ordering temperature from 45.74 mK to 45.80 mK.
+
+We will need correlation inequalities, and the method for obtaining them, going back to Ginibre \cite{gin}, and used for the quantum XY model with spin $1/2$ in \cite{blu,gal}, is by doubling the system. For an operator $A$ of one atom or nucleus, we set $A^\pm=A\otimes1\pm1\otimes A$. We first have the following result, regarding the nuclei. The trace formula in the proof appears in the recent paper \cite{mis}, where it is used for the quantum XY model:
+
+\begin{lemma}
+For any nuclear spin $I$, any product of operators $I^{1+},I^{1-},I^{2+},-I^{2-}$ has trace $\geq0$.
+\end{lemma}
+
+\begin{proof}
+We realize the 2 copies of the spin $I$ on the polynomials of degree $n=2I$ in 2 variables $z_\pm$, and in 2 variables $w_\pm$, with $I^1=\frac{1}{2}(z_+\partial_{z_+}-z_-\partial_{z_-})$ and $I^2=\frac{1}{2}(z_+\partial_{z_-}+z_-\partial_{z_+})$, and the same for $w$. Consider the following variables:
+$$u_{1,2}=\frac{z_+w_+\mp z_-w_-}{\sqrt2}\quad,\quad u_{3,4}=\frac{z_+w_-\pm z_-w_+}{\sqrt2}$$
+A direct computation shows that, with $P_{ij}=u_i\partial_j+u_j\partial_i$, our operators act on these variables, and so on the polynomials in $u_1,\ldots,u_4$, as follows:
+$$I^{1+}=P_{12}\quad,\quad I^{1-}=P_{34}\quad,\quad I^{2+}=P_{23}\quad,\quad-I^{2-}=P_{41}$$
+The polynomials of degree $n$ in $u_i$ give all the polynomials of degree $n$ in $z_\pm$, and in $w_\pm$. The only relation between the $u_i$ is $q=0$, with $q=u_1^2-u_2^2+u_3^2-u_4^2$, and the operators $P_{ij}$ above satisfy $P_{ij}q=0$. Thus our space is the quotient of the polynomials of degree $n$ by $q$ times those of degree $n-2$, and the trace of a product $W$ is:
+$$Tr(W)=Tr_n(W)-Tr_{n-2}(W)$$
+Here $Tr_k$ is the trace over the polynomials of degree $k$, with $Tr_k=0$ for $k<0$. In the basis of monomials $u^\nu$, the entries of $u_i\partial_j$ are the numbers $\nu_j$, so $Tr_k(W)$ is a sum over closed loops of monomials of degree $k$, with weights which are products of exponents. Now if we multiply all the monomials of a loop of degree $n-2$ by $u_1^2$, we obtain a loop of degree $n$, whose weight can only be bigger, and different loops produce different loops. Thus $Tr_n(W)\geq Tr_{n-2}(W)$, as desired.
+\end{proof}
+
+The result for the electrons follows from the one for the nuclei, with $I=1$. We include here the case where the doublet is split, with energies $D_1,D_2$, which will be needed later:
+
+\begin{lemma}
+With $P_i=|i\rangle\langle i|$ and $U=D_1P_1+D_2P_2$, with $D_1,D_2\geq0$, any product of operators $S^{1+},S^{1-},S^{2+},-S^{2-}$ and $e^{-tU^+}$ with $t\geq0$ has trace $\geq0$.
+\end{lemma}
+
+\begin{proof}
+The matrices $S^1,S^2$ are components of a spin $1$, so Lemma 6.2 applies to them. On the other hand, we have $P_1=1-(S^2)^2$ and $P_2=1-(S^1)^2$, and so:
+$$-U^+=-2(D_1+D_2)+D_1((S^2)^2)^++D_2((S^1)^2)^+\quad,\quad((S^i)^2)^+=\frac{1}{2}\left((S^{i+})^2+(S^{i-})^2\right)$$
+Thus $-U^+$ is, up to a scalar, a combination with positive coefficients of products of our operators, the sign of $S^{2-}$ disappearing when taking the square. By expanding the exponentials $e^{-tU^+}$, we obtain the result.
+\end{proof}
+
+Observe that the positivity of $D_1,D_2$ was important. By putting together what we have, we obtain the following inequalities, that we will use many times in what follows:
+
+\begin{theorem}
+Let $P,Q$ be products of variables of type $S^1_x(u)$ and $I^1_x(u)$, and let $V$ be $S^2_xS^2_y$ or $S^2_xI^2_x$, at a certain time. Then, with all the products below being time-ordered,
+$$\langle P\rangle\geq0\quad,\quad\langle PQ\rangle\geq\langle P\rangle\langle Q\rangle\quad,\quad\langle PV\rangle\leq\langle P\rangle\langle V\rangle$$
+and so $\langle P\rangle$ increases with $J,h$, and with the coefficient of $S^1_xI^1_x$, and decreases with $J'$, and with the coefficient of $S^2_xI^2_x$.
+\end{theorem}
+
+\begin{proof}
+Consider 2 independent copies of the system, the second one being denoted with primes. With $b^\pm=b\pm b'$ we have the following formulas:
+$$bc\pm b'c'=\frac{1}{2}(b^+c^\pm+b^-c^\mp)$$
+Thus $P+P'$, $P-P'$, $Q-Q'$ are polynomials with positive coefficients in the variables $S^{1\pm},I^{1\pm}$, while $V-V'$ is minus such a polynomial in $S^{2+},-S^{2-},I^{2+},-I^{2-}$. The same goes for the terms of $-H-H'$, other than those with $N$, because $V+V'=\frac{1}{2}(b^+c^++b^-c^-)$. Now when expanding the exponential of $-\beta(H+H')$ with respect to these terms, we obtain traces which factorize over the atoms and nuclei, and which are $\geq0$ by Lemma 6.2 and Lemma 6.3. Thus we have:
+$$\langle P\rangle=\frac{1}{2}\langle P+P'\rangle\geq0\quad,\quad\langle PQ\rangle-\langle P\rangle\langle Q\rangle=\frac{1}{2}\langle(P-P')(Q-Q')\rangle\geq0$$
+The same computation with $V$ in the place of $Q$ gives the third inequality, and the last assertion follows by differentiating.
+\end{proof}
+
+We can now compare the singlet-doublet model with the model from section 2, and transfer all our upper bounds. The result here, which is valid on any lattice, is as follows:
+
+\begin{theorem}
+The correlations $\langle S^1_x(0)S^1_y(v)\rangle$ and the magnetization $\langle S^1_x\rangle$ of the singlet-doublet model are at most equal to those of the $2$ singlet model with the same $J,a,h$, and with $\Gamma=D/2$. In particular, there is no order in the component $S^1$ at $T>T_1$, no matter what $J'\geq0$ is.
+\end{theorem}
+
+\begin{proof}
+By Theorem 6.4 the quantities in the statement can only increase when we remove $J'$ and the terms $aS^2_xI^2_x$. In the model which remains the matrices $I^1_x$ commute with the Hamiltonian, and each atom is either in the state $|2\rangle$, where it stays and where $S^1=0$, or in the space spanned by $|0\rangle,|1\rangle$. On this space, in the basis where $S^1$ is diagonal, we have $S^1=\sigma^z$ and $DN=\Gamma(1-\sigma^x)$. We therefore obtain an average, over the random set $Y$ of the atoms in the state $|2\rangle$, of 2 singlet models on $\Lambda-Y$. By Proposition 2.3 (1), the correlations on $\Lambda-Y$ are smaller than those on $\Lambda$, and this gives the first assertion.
+
+As for the second assertion, at $T>T_1$ the magnetization is by Theorem 4.1 at most $Kh$, with $K$ not depending on $\Lambda$, and so there is no order, as in the proof of Proposition 2.5 (1).
+\end{proof}
+
+The same argument applies to Theorem 4.3 and Theorem 4.4. For the isotropic exchange, $J'=J$, the 2 components of the spin play the same role, and we conclude that there is no order in $S^1$ or $S^2$, at $T>T_1$.
+
+Let us discuss now the existence of the order, in the case where this appears along one direction. The exchange between the hexagonal sites of praseodymium is strongly anisotropic in the plane, the lowest excitations are longitudinal, and it is the component of the spin parallel to the ordering vector which orders \cite{jma}. We will assume in the remainder of this section that only this component is coupled, that is, $J'=0$, and we will discuss the general case in the next section. The hyperfine coupling remains the full one, and the nuclei are quantum. We denote by $\chi_1'(T)$ the susceptibility of one atom with its nucleus:
+$$\chi_1'(T)=\int_0^\beta\langle S^1(0)S^1(v)\rangle dv\quad,\quad J=J'=h=0$$
+
+This can be computed by diagonalizing a matrix of size $3(2I+1)$, so of size $18$ for praseodymium. We have the following result, which is similar to Theorem 4.6:
+
+\begin{theorem}
+Consider the singlet-doublet model with $J'=0$, and with nearest neighbor exchange on $\mathbb Z^d$, with $d\geq3$. If $J_0\chi_1'(T)>G_d$ then there is order, with the spontaneous magnetization satisfying:
+$$m_*\geq\sqrt{T\left(\chi_1'(T)-\frac{G_d}{J_0}\right)}$$
+Thus, the quantum fluctuations of the nuclei enter only via the function $\chi_1'$.
+\end{theorem}
+
+\begin{proof}
+In the basis where $S^1$ and $I^1$ are diagonal, we have $|0\rangle=\frac{1}{\sqrt2}(|+\rangle+|-\rangle)$, and so $-DN=D|0\rangle\langle0|-D$ and $S^2$ have positive entries outside the diagonal. The same holds for $I^2$, for a suitable choice of the phases. Thus, the Trotter formula gives a representation as in section 2, with $S^1_x(u)\in\{-1,0,1\}$ being random paths, whose law, when $J=0$, is the same at all $x$, and with the exchange coupling only these paths. This is what was needed in the proof of Proposition 4.5, with the fact that the vectors $\varphi_x$ have now variable length being not a problem for \cite{fss}, and so this proposition holds. The proof of Proposition 2.5 (2) applies as well, the symmetry $X\to-X$ coming from the rotation by $\pi$ around the second axis.
+
+It remains to see that $\int_0^\beta\langle S^1_0(0)S^1_0(v)\rangle dv\geq\chi_1'(T)$, and this follows from Theorem 6.4, because the correlations increase with $J$. We can then conclude as in the proof of Theorem 4.6.
+\end{proof}
+
+We are led to the question of understanding $\chi_1'(T)$ at low temperature. A new phenomenon appears here. Consider a vector $v$ with $I^3v=mv$. The vectors $|0\rangle\otimes v$ and $|1\rangle\otimes I^1v+|2\rangle\otimes I^2v$ span a space which is invariant under the Hamiltonian of the atom. With $q_m=I(I+1)-m^2$, the lowest energy there is:
+$$E_m=\frac{D-\sqrt{D^2+4a^2q_m}}{2}$$
+
+Thus the nucleus prefers the smallest possible $|m|$, and what happens next depends on whether $I$ is an integer or not. For the half-integers we have:
+
+\begin{theorem}
+Assume that $I$ is a half-integer, as is the case for praseodymium, and that we are in the setting of Theorem $6.6$, with $a,J>0$. Then there is order at any temperature satisfying:
+$$T<\frac{J_0}{G_d}\cdot\frac{(2I+1)a^2}{6(D^2+4a^2q)}\quad,\quad q=I(I+1)-\frac{1}{4}$$
+In particular, for $a$ small there is order at $T<ka^2/\Gamma$, with $k>0$ depending only on $R,I,d$.
+\end{theorem}
+
+\begin{proof}
+The ground space of the atom is spanned by the 2 vectors $\psi_\pm$ obtained as above with $m=\pm1/2$, having the same energy. Such a vector is $\cos t\,|0\rangle\otimes v$ plus $\sin t$ times the normalized second vector, with $\tan(2t)=2a\sqrt q/D$. Since the matrix element of $I^1$ between $m=\pm1/2$ is $(2I+1)/4$ in absolute value, we obtain:
+$$|\langle\psi_+|S^1|\psi_-\rangle|=\frac{\sin(2t)}{\sqrt q}\cdot\frac{2I+1}{4}=\frac{(2I+1)a}{2\sqrt{D^2+4a^2q}}$$
+The atom has $3(2I+1)$ states, so the probability of the ground space is at least $\frac{2}{3(2I+1)}$. The 2 vectors having the same energy, their contribution to $\chi_1'(T)$ is this probability, times $\frac{1}{T}|\langle\psi_+|S^1|\psi_-\rangle|^2$. We conclude that we have:
+$$\chi_1'(T)\geq\frac{(2I+1)a^2}{6(D^2+4a^2q)T}$$
+Thus Theorem 6.6 applies, and gives the first assertion. The second assertion follows from it, because with $D=2\Gamma$ and $J_0=R\Gamma$, the quantity on the right is of order $a^2/\Gamma$.
+\end{proof}
+
+Together with Theorem 6.5 and Theorem 4.4, we conclude that for $R<R_c$ the order appears, for $a$ small, between 2 multiples of $a^2/\Gamma$ in this case too. We can also find the behavior of $\chi_1'$ at the scale $a^2/\Gamma$, as in section 3. Consider the following quantity, with $M=(I^3)^2/2k$:
+$$C'(k)=\int_0^1\frac{Tr(e^{-(1-u)M}I^1e^{-uM}I^1)}{Tr(e^{-M})}\,du$$
+
+With $T=ka^2/\Gamma$ and $a\to0$ we have $J_0\chi_1'(T)\to R(1+C'(k)/k)$, exactly as in Theorem 3.3. For $I$ half-integer, $C'(k)$ equals $(2I+1)^2/16$ at $k=0$, and $C=I(I+1)/3$ at $k=\infty$. For praseodymium these 2 numbers are $9/4$ and $35/12$, and in between, $C'(k)$ can be slightly bigger than both, because the nucleus likes to be in the plane.
+
+When $I\geq1$ is an integer, the ground state of one atom with its nucleus is unique, and $\chi_1'(T)$ stays bounded when $T\to0$. A computation gives $C'(k)/k\leq2I(I+1)$, with equality in the limit $k\to0$, and so already in mean field theory, order at $a\to0$ appears only when:
+$$R>\frac{1}{1+2I(I+1)}$$
+
+In fact, the function $\chi_1'$ can be computed explicitly, and has the same properties as the function $\chi_1$ from section 3:
+
+\begin{theorem}
+For any $a>0$ and any $I$, the function $\chi_1'(T)$ is strictly decreasing. When $I$ is a half-integer it decreases from $\infty$ to $0$, and so for any $\lambda>0$ the equation $J_0\chi_1'(T)=\lambda$ has a unique solution.
+\end{theorem}
+
+\begin{proof}
+Consider an atom with $S^1$ in a field $h$. In the decomposition given by $|0\rangle$ and by $|1\rangle,|2\rangle$, the part of the Hamiltonian outside the diagonal is given, up to a sign, by $B=(aI^1+h,aI^2)$, and with $x_m=\Gamma^2+a^2(I(I+1)-m^2)$ we have:
+$$\Gamma^2+B^*B=diag(x_m)+2ahI^1+h^2$$
+Each eigenvalue $E^2$ of this matrix gives the energies $\Gamma\pm E$, and there are $2I+1$ more states, at energy $2\Gamma$. Thus the partition function is as follows:
+$$z(h)=e^{-\beta\Gamma}\left(2\,Tr\cosh\left(\beta\sqrt{diag(x_m)+2ahI^1+h^2}\right)+(2I+1)e^{-\beta\Gamma}\right)$$
+We differentiate twice at $h=0$. With $E_m=\sqrt{x_m}$ and $f_m=\sinh(\beta E_m)/E_m$, and with $f_m$ being regarded as a function of $x_m$, by using the formula of the matrix elements of $I^1$ we obtain:
+$$\chi_1'=\frac{\sum_mf_m+\sum_{m<I}\left(I(I+1)-m(m+1)\right)\frac{f_m-f_{m+1}}{2m+1}}{\sum_m\cosh(\beta E_m)+(I+\frac{1}{2})e^{-\beta\Gamma}}$$
+For $m=-1/2$ the fraction on top must be replaced by $a^2f'_{1/2}$. Now let $E_*$ be the biggest of the $E_m$, attained at $m=0$ or at $m=\pm1/2$, and $f_*$ be the corresponding $f_m$. By collecting the terms, the numerator is:
+$$f_*\left(2I+1+\sum_{E_m<E_*}\left(\frac{2(I+1/2)^2}{4m^2-1}-\frac{1}{2}\right)\left(1-\frac{f_m}{f_*}\right)+\iota a^2\left(I+\frac{1}{2}\right)^2\frac{f_*'}{f_*}\right)$$
+Here $\iota$ is $1$ for $I$ half-integer, and $0$ otherwise, and the coefficients in the sum are positive. Since $y\coth y$ is increasing, $f_m/f_*$ decreases with $\beta$, and $f_*'/f_*=(\beta E_*\coth(\beta E_*)-1)/2E_*^2$ increases. The quotient of $f_*$ by the denominator of $\chi_1'$ increases too, as we can see by dividing by $\cosh(\beta E_*)$. Thus $\chi_1'$ is strictly increasing in $\beta$. The limit at $T\to\infty$ is clear, and the one at $T\to0$ was found in the proof of Theorem 6.7.
+\end{proof}
+
+The above formula was verified by the program {\tt replicas.py}. For $I$ integer it gives $\chi_1'(T)\to(1+2I(I+1))/E_*$ with $T\to0$, for any $a>0$, which improves the above computation at $a\to0$. Thus, the creation of order at any $R>0$, by weakly coupled nuclei, should be special to the half-integer nuclear spins, and praseodymium, with $I=5/2$, is on the good side. By the results in the next section, the integer nuclear spins can order too, once $R$ is not too small.
+
+\section{Order in both directions}
+
+We discuss now the case where both components are coupled, $0\leq J'\leq J$. This is needed for the metal, where the exchange acts on both components, and where neutrons show the moments slowly turning in the plane, below 40 mK \cite{ssm}. The infrared bound still holds, but the last step in the proof of Theorem 6.6 does not work, because $J'$ decreases the correlations of $S^1$. In fact, for $J'=J$, the inequality $\int_0^\beta\langle S^1_0(0)S^1_0(v)\rangle dv\geq\chi_1'(T)$ fails in general, as shown by the program {\tt doublet.py}, on rings with up to 4 atoms. For instance for 2 atoms, coupled by $-(S^1S^1+S^2S^2)$, and with $I=1/2$, $D=2$, $a=1.5$, $T=0.05$, the quantity on the left is 2.88, and the one on the right is 5.80.
+
+We will use another method. The idea is that a nucleus feels the exchange only via its own electrons, so it moves slowly, and the electrons must follow it. We use the following quantities, for one atom of the lattice:
+$$X=\int_0^\beta\langle S^1(0)S^1(v)\rangle dv\quad,\quad e_i=\langle S^iI^i\rangle\quad,\quad b=\langle(I^1)^2\rangle$$
+
+Here is the precise statement, expressing the fact that the electrons follow the nucleus:
+
+\begin{lemma}
+In the singlet-doublet model, with any $J,J'$, we have
+$$X\geq\frac{e_1^2}{Tb+ae_2/4}$$
+provided that $e_2\geq0$, and that the denominator does not vanish.
+\end{lemma}
+
+\begin{proof}
+In a basis of eigenvectors of $H$, with energies $E_m$ and probabilities $\pi_m$, and with $\pi_{mn}=(\pi_m+\pi_n)/2$ and $y=\beta(E_m-E_n)/2$, we have the following formulas, the first one being standard, and the second one coming from the fact that $S^1$ and $I^1$ commute:
+$$X=\beta\sum_{mn}\pi_{mn}\,\frac{\tanh y}{y}\,|S^1_{mn}|^2\quad,\quad e_1=\sum_{mn}\pi_{mn}S^1_{mn}I^1_{nm}$$
+We also have the following formula, for the double commutator:
+$$\langle[I^1,[H,I^1]]\rangle=\frac{4}{\beta}\sum_{mn}\pi_{mn}\,y\tanh y\,|I^1_{mn}|^2$$
+Now observe that we have the following estimate, valid for any $y$:
+$$\frac{y}{\tanh y}=y\tanh y+\frac{2y}{\sinh2y}\leq y\tanh y+1$$
+Thus, by using the Cauchy-Schwarz inequality, we obtain:
+\begin{eqnarray*}
+e_1^2
+&\leq&\sum_{mn}\pi_{mn}\,\frac{\tanh y}{y}\,|S^1_{mn}|^2\cdot\sum_{mn}\pi_{mn}\,\frac{y}{\tanh y}\,|I^1_{mn}|^2\\
+&\leq&\frac{X}{\beta}\left(b+\frac{\beta}{4}\,\langle[I^1,[H,I^1]]\rangle\right)
+\end{eqnarray*}
+The nucleus appears in $H$ only via $-a(S^1I^1+S^2I^2)$, so the double commutator is $aS^2I^2$, and its average is $ae_2$. But this gives the estimate in the statement.
+\end{proof}
+
+The above proof works for any selfadjoint operator $B$ in the place of $I^1$, and gives the following inequality, that we will use later too:
+$$\frac{1}{4}\langle S^1B+BS^1\rangle^2\leq X\left(T\langle B^2\rangle+\frac{1}{4}\langle[B,[H,B]]\rangle\right)$$
+
+
+This is in the spirit of the Falk-Bruch inequality \cite{fbr}. The point with the above estimate is that the exchange does not appear in it. We need now a lower bound for $e_1$. Let $E(h)$ be the ground state energy, per atom, of the electronic model on $\mathbb Z^d$, with $a=0$, and with a magnetic field $h$ acting on $S^1$. We have:
+
+\begin{lemma}
+Assume $0\leq J'\leq J$, with the same shape, and $h=0$. Then $e_1\geq e_2\geq0$, and
+$$a(e_1+e_2)\geq E(0)-E(aI)-T\log(6I+3)$$
+up to a quantity which vanishes when $\Lambda\to\mathbb Z^d$, with $a,T$ being fixed.
+\end{lemma}
+
+\begin{proof}
+When $J=J'$ we have $e_1=e_2$, by symmetry. When increasing $J$, starting from $J'$, Theorem 6.4 shows that $e_1$ increases, and that $e_2$ decreases, so $e_1\geq e_2$. The positivity of $e_2$ follows from Theorem 6.4 too, by exchanging the 2 components.
+
+Let $f(a)$ be the free energy per atom, and $f_e(h)$ be the one of the electronic model. The function $f$ is concave, with $-f'(a)=e_1+e_2$, so $a(e_1+e_2)\geq f(0)-f(a)$. By the variational principle, with all the nuclei in the state where $I^1=I$, in which the averages of $I^2$ vanish, we have $f(a)\leq f_e(aI)$. Finally, we have $f(0)=f_e(0)-T\log(2I+1)$, and $E-T\log3\leq f_e\leq E$, because each atom has 3 electronic states. This gives the result.
+\end{proof}
+
+We can now formulate our main result in this section. We define the susceptibility of the electrons in the ground state, which might be infinite, as being the following quantity:
+$$\chi_e=\liminf_{h\to0}\frac{2(E(0)-E(h))}{h^2}$$
+
+With this convention, we have the following result, for any nuclear spin $I$, integer or not:
+
+\begin{theorem}
+Consider the singlet-doublet model with nearest neighbor exchange on $\mathbb Z^d$, with $d\geq3$ and $0\leq J'\leq J$. If the electrons alone satisfy
+$$I^2J_0\chi_e>F_d$$
+with $F_d$ being as in section $5$, then there are $k,\delta>0$ such that for $0<a<\delta\Gamma$ there is order at any $T<ka^2/\Gamma$.
+\end{theorem}
+
+\begin{proof}
+We choose $\chi<\chi_e$ still satisfying the condition in the statement. For $a$ small we have $E(0)-E(aI)\geq\chi a^2I^2/2$. Thus with $T=ka^2/\Gamma$, Lemma 7.2 gives:
+$$e_1\geq\frac{a}{\Gamma}\,z\quad,\quad z=\frac{\Gamma\chi I^2}{4}-\frac{k\log(6I+3)}{2}$$
+This holds up to a quantity which vanishes with $\Lambda\to\mathbb Z^d$. We use now the modes $S_p=|\Lambda|^{-1/2}\sum_xe^{ipx}S^1_x$ and $I_p=|\Lambda|^{-1/2}\sum_xe^{ipx}I^1_x$, and we set $e(p)=\langle S_pI_{-p}\rangle$ and $b(p)=\langle I_pI_{-p}\rangle$, whose averages over $p$ are $e_1$ and $b\leq I^2$. The proof of Lemma 7.1 applies to these modes and their adjoints, and since the double commutators between different atoms vanish, we obtain, with $\chi(p)$ being the susceptibility at $p$:
+$$e(p)^2\leq\chi(p)\left(Tb(p)+\frac{ae_2}{4}\right)$$
+
+On the other hand, the matrices $S^1,S^2$ are real, and so is the rest of the Hamiltonian, when choosing $I^1,I^2$ real. Thus we are in the setting of Dyson, Lieb and Simon \cite{dls}, and the infrared bound in Proposition 4.5 holds for the component $S^1$, no matter what $J'\geq0$ is. Assume now that, at fixed $a,T$, we have $\chi_\Lambda/|\Lambda|\to0$ along a subsequence. Then the contribution of $p=0$ to the average of $e(p)$ is small, and by using $e_2\leq e_1$, by averaging over $p$, and with $T=ka^2/\Gamma$, we obtain, up to a small quantity:
+$$e_1\leq\sqrt{\frac{TI^2G_d}{J_0}}+\sqrt{\frac{ae_1F_d}{4J_0}}=\frac{a}{\Gamma}\,I\sqrt{\frac{kG_d}{R}}+\sqrt{e_1}\,\sqrt{\frac{a}{\Gamma}\cdot\frac{F_d}{4R}}$$
+With $k\to0$ we have $4Rz\to I^2J_0\chi>F_d$, so this contradicts $e_1\geq az/\Gamma$, for $k$ small. We conclude that $\chi_\Lambda\geq\varepsilon|\Lambda|$, for some $\varepsilon>0$, and any $\Lambda$ large. Finally, in the basis where $S^1,I^1$ are diagonal, the exchange term $J'S^2_xS^2_y$ has positive entries, so the representation by random paths from the proof of Theorem 6.6 still holds, and Proposition 2.5 (2) shows that there is order.
+\end{proof}
+
+There are several comments to be made here. First, the order is the one of the electronic component $S^1$, and we will see at the end of this section that the nuclei are ordered too. Also, for the antiferromagnetic exchange the result is the same, by rotating by $\pi$ the spins on one of the 2 sublattices. Also, there are infrared bounds for certain exchanges of long range, as for instance those decreasing as a power of the distance, see \cite{bju,fil}, and for these the same proof works, with $F_d$ being replaced by the square of the average of $(J_0/(J_0-J(p)))^{1/2}$, where $J(p)$ is the Fourier transform of the exchange.
+
+In order to apply the above theorem, we need to know that the electrons are easy enough to magnetize. By Theorem 6.4 the magnetization of the electrons decreases with $J'$, and by integrating with respect to $h$, we see that $\chi_e$ decreases with $J'$ too. Thus the worst case is $J'=J$. In order to deal with it, we can use a variational method, as follows:
+
+\begin{proposition}
+With $R'=J_0'/\Gamma$, assume that the ground state of the electrons, on any $\Lambda$ large, satisfies, with $w>0$,
+$$\langle P_0-P_1\rangle\geq w\quad,\quad\langle S^1_xS^1_y\rangle\leq s_1\quad,\quad\langle S^2_xS^2_y\rangle\leq s_2$$
+with $P_i=|i\rangle\langle i|$, and with $x,y$ neighbors. Then, when the denominator is positive,
+$$\Gamma\chi_e\geq\frac{w^2}{w-R(2w-1-s_1)+R's_2/4}$$
+and in the other case, $\chi_e=\infty$.
+\end{proposition}
+
+\begin{proof}
+We rotate all the atoms by an angle $\varphi$ in the plane spanned by $|0\rangle,|1\rangle$. Under this rotation, and for averages in the ground state, taken as the limit $T\to0$ of the equilibrium state, and so invariant under $S^1\to-S^1$ and $S^2\to-S^2$, we have:
+$$\langle S^1\rangle\to\sin2\varphi\,\langle P_0-P_1\rangle\quad,\quad\langle N\rangle\to\langle N\rangle+\sin^2\varphi\,\langle P_0-P_1\rangle$$
+$$\langle S^1_xS^1_y\rangle\to\cos^22\varphi\,\langle S^1_xS^1_y\rangle+\sin^22\varphi\,\langle(P_0-P_1)_x(P_0-P_1)_y\rangle$$
+$$\langle S^2_xS^2_y\rangle\to\cos^2\varphi\,\langle S^2_xS^2_y\rangle+\sin^2\varphi\,\langle Q_xQ_y\rangle$$
+Here $Q=|1\rangle\langle2|+|2\rangle\langle1|$, and $\langle Q_xQ_y\rangle\geq0$, because the entries of $-H$ outside the diagonal are positive in the basis $|0\rangle,|1\rangle,|2\rangle$. Also, since $cd\geq c+d-1$ for $c,d\in\{-1,0,1\}$, the average of $(P_0-P_1)_x(P_0-P_1)_y$ is at least $2\langle P_0-P_1\rangle-1$. With $W=\langle P_0-P_1\rangle\geq w$, and with $h$ small and $\varphi$ of order $h$, we obtain, up to $O(h^3)$:
+$$E(0)-E(h)\geq2\varphi hW-2\varphi^2\Gamma\left(W-R(2W-1-s_1)+\frac{R's_2}{4}\right)$$
+By choosing $\varphi$ proportional to $h$, in the best possible way, we obtain the bound in the statement, with $W$ instead of $w$. If the quantity in parentheses is $\leq0$ we can take $\varphi=Kh$ with $K$ arbitrary, and we obtain $\chi_e=\infty$. Finally, the quantity obtained is increasing in $W$, because with $K=R(1+s_1)+R's_2/4$, the derivative of $W^2/((1-2R)W+K)$ has the sign of $(1-2R)W+2K$, which is positive when the denominator is positive.
+\end{proof}
+
+It remains to estimate the correlations between neighbors, in the ground state of the electrons. For this purpose, we go back to the proof of Theorem 4.1, and keep the space and time variables there, instead of summing over them. We obtain in this way:
+
+\begin{proposition}
+Consider the $2$ singlet model without nuclei, at $h=0$ and $R<1$, with nearest neighbor exchange on $\mathbb Z_L^d$. If $P$ is the matrix of the simple random walk on this torus, then
+$$\langle\sigma_0(0)\sigma_x(u)\rangle\leq\sum_{n\geq0}J_0^nP^n(0,x)\,c^{*(n+1)}(u)$$
+where $c(u)$ is the correlation for one atom, and the convolution is over the circle of length $\beta$.
+\end{proposition}
+
+\begin{proof}
+Let $C_t(x,u)$ be the correlation in the statement, with the exchange being $tJ$, and let $B_t(x,u)$ be the sum on the right, with $J_0$ replaced by $tJ_0$, which converges because the integral of $c$ is at most $1/\Gamma$. By denoting by $*$ the convolution in space and time, and with $Q$ being $J_0P$ in space, and the Dirac mass at $0$ in time, the computation in the proof of Theorem 4.1 gives, before summing over $y$ and integrating over $v$:
+$$\frac{dC_t}{dt}\leq C_t*Q*C_t\quad,\quad\frac{dB_t}{dt}=B_t*Q*B_t$$
+At $t=0$ both functions are $\delta_{x0}c(u)$. With $F_t=C_t-B_t$ we have $\frac{dF_t}{dt}\leq F_t*Q*C_t+B_t*Q*F_t$. The functions $B_t,C_t$ are positive, with sums over space and time at most $\frac{1}{\Gamma(1-R)}$, so the maximum $f(t)$ of the positive part of $F_t$ satisfies $f(t)\leq\frac{2R}{1-R}\int_0^tf$. By the Gronwall lemma we have $f=0$, which gives the result.
+\end{proof}
+
+We can now estimate everything, by using the return probabilities $p_k$ of the random walk on $\mathbb Z^3$, at time $2k$, and the numbers $b_n$ given by:
+$$p_k=\frac{1}{36^k}\binom{2k}{k}\sum_{j=0}^k\binom{k}{j}^2\binom{2j}{j}\quad,\quad b_n=\frac{1}{4^n}\binom{2n}{n}$$
+
+These numbers are both decreasing, and $\sum_kp_k=G$ is the Watson integral. We have:
+
+\begin{theorem}
+For the nearest neighbor exchange on $\mathbb Z^3$, with $R<1$ and $0\leq J'\leq J$, we have
+$$\Gamma\chi_e\geq\frac{w^2}{(1-2R)w+R+5Rs/4}\quad,\quad s=\sum_{k\geq1}p_kb_{2k-1}R^{2k-1}\quad,\quad w=1-\frac{3Rs}{4}$$
+provided that $w$ and the denominator are positive.
+\end{theorem}
+
+\begin{proof}
+As explained above, we can assume $J'=J$. By Theorem 6.5 with $a=h=0$, the correlation of $S^1$ between neighbors is at most the one in Proposition 7.5, at $u=0$. We have $c(u)=\cosh(\beta\Gamma-2\Gamma u)/\cosh(\beta\Gamma)$, whose Fourier transform is $\frac{4\Gamma}{4\Gamma^2+\omega^2}\tanh(\beta\Gamma)$, so with $\beta\to\infty$ we obtain:
+$$\Gamma^nc^{*(n+1)}(0)\to\frac{1}{\pi}\int_{\mathbb R}\frac{dv}{(1+v^2)^{n+1}}=b_n$$
+Now with $L\to\infty$, the walk goes to a given neighbor only at odd times $n=2k-1$, with probability $p_k$, by symmetry. The convergences are dominated by $R^n$, and we conclude that the correlations of $S^1$ between neighbors, and those of $S^2$ too, are at most $s+o(1)$.
+
+On the other hand, the energy of the ground state is negative, because the product state $|0\rangle$ has energy $0$, and so $2\langle N\rangle-Rs\leq o(1)$. By symmetry $\langle P_1\rangle=\langle P_2\rangle=\langle N\rangle/2$, and it follows that $\langle P_0-P_1\rangle=1-\frac{3}{2}\langle N\rangle\geq w-o(1)$. Thus Proposition 7.4 applies, with $s_1=s_2=s$, up to $o(1)$, and gives the result.
+\end{proof}
+
+In order to have numbers, we can sum over $k\leq40$, and bound the remainder by using the fact that $\sum_{k>40}p_k$ is $G$ minus a finite sum. The same method applies to $\sqrt{F_3}=\sum_kp_kb_{2k}$, and gives $F_3<1.2492$. We obtain:
+
+\begin{theorem}
+For $I\geq5/2$, on the cubic lattice, the condition $I^2J_0\chi_e>F_3$ is satisfied for any $R\in[0.168,1)$, and any $J'\in[0,J]$. For $I=5/2$, lower bounds for $I^2J_0\chi_e/F_3$, valid for any $J'\in[0,J]$, are:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+\hline
+$R$&0.17&0.2&0.3&0.5&0.7&0.8&0.92&0.95\\
+\hline
+lower bound&1.01&1.24&2.09&4.58&8.70&11.54&14.79&15.17\\
+\hline
+\end{tabular}
+\end{center}
+In particular, this applies to praseodymium, where $R$ is about $0.92$.
+\end{theorem}
+
+\begin{proof}
+The table comes from Theorem 7.6, by using the program {\tt electrons.py}, which works with rational numbers, so without rounding errors. As for the first assertion, by summing over $k\leq40$ as above we have $s<0.143$ at $R=1$, and since $s/R$ increases with $R$, we have $s\leq0.143R$ for any $R$. The quotient in Theorem 7.6 decreases with $s$, so for $I=5/2$, and then for any $I\geq5/2$, it is enough to check that:
+$$\frac{25}{4}\left(1-0.10725R^2\right)^2>1.2492\left(\frac{1}{R}-1+0.143R\left(\frac{1}{2}+\frac{3R}{2}\right)\right)$$
+The function on the left is concave on $[0,1]$, and the one on the right is convex. Since the estimate holds at $R=0.168$ and at $R=1$, it holds in between too.
+\end{proof}
+
+We can also find an explicit temperature, for the true value of $a$. With the numbers of praseodymium, which are $D=3.52\times11.6045$ K, $a=0.0525\sqrt{10}$ K and $I=5/2$, we have:
+
+\begin{theorem}
+Consider the singlet-doublet model with the numbers of praseodymium, with nearest neighbor exchange on $\mathbb Z^3$, and with $R=0.92$. Then for any $J'\in[0,J]$, there is order in the component $S^1$ at any temperature $T\leq3.43$ mK.
+\end{theorem}
+
+\begin{proof}
+Since the magnetization decreases with $J'$, by Theorem 6.4, it is enough to deal with the case $J'=J$. Here we have $e_1=e_2$ by symmetry, and $b\leq\frac{1}{2}(I(I+1)-\frac{1}{4})=\frac{17}{4}$, because $(I^3)^2\geq\frac{1}{4}$. We denote by $f(\alpha)$ the free energy per atom when the hyperfine coupling is $\alpha$ instead of $a$. This function is concave, with $f'(\alpha)=-2e_1(\alpha)$. We improve Lemma 7.2 in 3 ways, with the numbers being in kelvins.
+
+(1) We use as trial state the equilibrium state of the electrons at temperature $T$, rotated as in the proof of Proposition 7.4, with the nuclei in the state $I^1=I$. The rotation does not change the entropy of the electrons, which therefore disappears from the computation, and with $\mathcal E$ being the energy which is gained we obtain:
+$$f(0)-f(a)\geq\mathcal E-T\log6$$
+Now let $s',w'$ be bounds for the correlations between neighbors, and for $\langle P_0-P_1\rangle$, at temperature $T$. With $x=\sin^2\varphi$ and $y=\sin2\varphi$, the computation in the proof of Proposition 7.4, without approximations, and with $h=aI$, gives:
+$$\mathcal E\geq w'(aIy-2\Gamma x+J_0y^2)-\frac{J_0}{2}\left((1+s')y^2+s'x\right)$$
+
+(2) In order to find $s',w'$, we go back to the proof of Theorem 7.6. At $T>0$ the integral there becomes a sum over the frequencies $2\pi kT$, and the terms with $k\neq0$ are bounded by the integral, so $\Gamma^nc^{*(n+1)}(0)\leq b_n+T/\Gamma$. As for $w'$, we need an upper bound for the energy of the electrons, and we can do better than with the product state $|0\rangle$. Consider the vector whose coefficient on a configuration in $\{0,1,2\}^\Lambda$, having $k$ excited atoms, is $v^{k/2}$ times the number of ways of cutting these $k$ atoms into pairs of neighbors in the same state. With $n=\langle N_x\rangle$, and with the sum being over the bonds $xy$, and over $i=1,2$, by removing a pair, and then by adding a pair, we obtain:
+$$\frac{n|\Lambda|}{v}=\sum_{xy,i}\Big\langle|ii\rangle\langle00|+|00\rangle\langle ii|\Big\rangle\geq6|\Lambda|\cdot2v(1-2n)$$
+Thus $n\geq\frac{12v^2}{1+24v^2}$, and since the other entries of the exchange are positive, the energy of the electrons per atom is at most $\Gamma(2-\frac{R}{6v})n$, which at $v=0.037$ is smaller than $-0.034\,\Gamma$. We can therefore take:
+$$s'=s+(G-1)\frac{T}{\Gamma}\quad,\quad w'=1-\frac{3}{4}\left(Rs'+\frac{T\log3}{\Gamma}-0.034\right)$$
+
+(3) We compare $f(a)$ with $f(a')$ instead of $f(0)$, with $a'=4.5\,a\sqrt T$. For $\alpha\leq a'$, as in the proof of Theorem 6.5, and then by Lemma 4.2, we have $e_1(\alpha)\leq\alpha C\chi_{loc}$, with $\chi_{loc}$ being the integral of $\langle\sigma_0(0)\sigma_0(u)\rangle$ for the 2 singlet model with coupling $\alpha$. Theorem 4.3 for one atom gives $1/\chi_1(T)\geq\Gamma-C\alpha^2/T>J_0$. Thus we can use Proposition 7.5, whose proof works with the nuclei being included in $c(u)$, and by integrating over $u$ we obtain, with $\Lambda\to\mathbb Z^3$:
+$$\chi_{loc}\leq\sum_{k\geq0}\chi_1(T)(J_0\chi_1(T))^kP^k(0,0)\leq\frac{G}{J_0}$$
+We conclude that $f(0)-f(a')\leq Ca'^2G/J_0<0.132\,T$. By concavity we have $2(a-a')e_1\geq f(a')-f(a)$, and by putting everything together, and with $\log6<1.792$, we obtain:
+$$e_1\geq\frac{\mathcal E-1.924\,T}{2a(1-4.5\sqrt T)}$$
+
+At $T=3.43$ mK we have $s'<0.10793$ and $w'>0.95088$, and with $\tan\varphi=0.039$ this gives $\mathcal E>0.01544$. All these estimates improve when $T$ decreases, and we obtain $e_1>0.03613$ at any $T\leq3.43$ mK, because this amounts in saying that a concave function of $\sqrt T$ is positive, and it is enough to check this at the endpoints. By inserting this into Lemma 7.1 we obtain $J_0X>1.525>G$, the computations being done by the program {\tt electrons.py}, with rational numbers and with $G<1.517$. By summing the infrared bound over $p$, as in the proof of Theorem 4.6, we obtain $\chi_\Lambda\geq\varepsilon|\Lambda|$, and we can conclude as in the proof of Theorem 7.3.
+\end{proof}
+
+The above temperature is a sufficient one, and is smaller than the 6.65 mK that we get when $J'=0$, and than the 50-60 mK where the metal orders. With (1) only, the same method gives 2.15 mK. The same ideas can be used at $a$ small, for extending the range of $R$, and also above the threshold, where the electrons do not need the nuclei, and we have:
+
+\begin{theorem}
+Consider the singlet-doublet model on $\mathbb Z^3$, with nearest neighbor exchange, $0\leq J'\leq J$, and $I\geq5/2$. For any $R\geq0.148$ there are $k,\delta>0$ such that for $0<a<\delta\Gamma$ there is order at any $T<ka^2/\Gamma$.
+\end{theorem}
+
+\begin{proof}
+By Theorem 6.4 we can assume $J'=J$, and by Theorem 7.7 it remains to discuss 2 cases.
+
+(1) Assume $R\in[0.148,0.168]$. We compare $f(a)$ with $f(ta)$, with $t=0.285$. At $\alpha\leq ta$, by removing $J'$ and $\alpha S^2I^2$ we are led to electrons in classical fields, which are at most $\alpha I$ in absolute value, so as in the proof of Lemma 8.2 below we have $e_1(\alpha)\leq\frac{\alpha I^2}{\Gamma(1-R)}$, and so $f(0)-f(ta)\leq\frac{t^2a^2I^2}{\Gamma(1-R)}$. The proof of Theorem 7.3 applies then, with the condition there being replaced by:
+$$\frac{RI^2}{1-t}\left(\Gamma\chi_e-\frac{2t^2}{1-R}\right)>F_3$$
+By Theorem 7.6 with $s\leq0.143R$ we have $\Gamma\chi_e>1.1624$ on our interval, and so the quantity on the left is bigger than $1.2512$, while $F_3<1.2492$.
+
+(2) Assume $R\geq1$. We can assume $\chi_e<\infty$. Consider the electrons in the ground state, taken as the limit $T\to0$ of the equilibrium state, and set $M=\sum_xS^1_x$ and $c=\langle M^2\rangle/|\Lambda|^2$. By perturbing this state with the operator $1+M/|\Lambda|$, we obtain a state with magnetization $\frac{2c}{1+c}$, whose energy per atom is bigger only by $O(|\Lambda|^{-2})$, because $\langle[M,[H,M]]\rangle=O(|\Lambda|)$. Thus $c\to0$, because otherwise $E(0)-E(h)$ would be at least linear in $h$, and $\chi_e=\infty$.
+
+Now let $n=\langle N\rangle$ and $W=\langle P_0-P_1\rangle=1-\frac{3n}{2}$, and let $s,u$ be the averages of $S^1_xS^1_y$ and $S^3_xS^3_y$, for $x,y$ neighbors, so that $|u|\leq n$. With $b(p)=\langle S_pS_{-p}\rangle$, as in the proof of Proposition 5.6, and with the double commutator being now $4\Gamma W+J_0(s-u\gamma_p)$, the infrared bound gives, for $p\neq0$ and with $T\to0$:
+$$b(p)^2\leq\frac{1}{1-\gamma_p}\left(\frac{W}{R}+\frac{s-u\gamma_p}{4}\right)$$
+The point $p=0$ does not contribute to the averages, because $c\to0$. The quantity in parentheses is at most $5/4$, because $R\geq1$, $s\leq1$ and $W+\frac{n}{4}\leq1$. The average of $\gamma_p^2$ over the points with $\gamma_p>0$ is $\frac{1}{12}$, and the one of $(1-\gamma_p)^{-1}$ over the other points is at least $\frac{1}{4}$, so by Cauchy-Schwarz:
+$$s=\int\gamma_pb(p)dp\leq\sqrt{\frac{5}{4}\cdot\frac{1}{12}\left(G-\frac{1}{4}\right)}<0.364$$
+Similarly, since the average of $b(p)$ is $\langle(S^1)^2\rangle=\frac{2+W}{3}$, we have:
+$$\left(\frac{2+W}{3}\right)^2\leq G\left(\frac{W}{R}+\frac{s}{4}\right)$$
+This shows that $W>0$, and then that $R\leq W\left(\frac{(2+W)^2}{9G}-0.091\right)^{-1}<1.761$, the function in the middle being increasing on $[0,1]$. Finally, the energy is negative, so $W\geq1-\frac{3Rs}{4}>0.519$. By Proposition 7.4, with $w=0.519$ and $s_1=s_2=0.364$, and by using $R\geq1$, we obtain:
+$$I^2J_0\chi_e\geq\frac{25}{4}\cdot\frac{w^2}{1-w+5s_1/4}>1.79>F_3$$
+Thus Theorem 7.3 applies, and gives the result. The computations are done by the program {\tt electrons.py}, with rational numbers.
+\end{proof}
+
+The small values of $R$ will be discussed in the next section. In all the above results the order is the one of the electrons, while in experiments with compounds as ${\rm PrNi}_5$ it is the order of the nuclei which is measured. For the 2 singlet model the electronic order implies the nuclear one, by Proposition 2.5 (3), and here is the analogue of this fact:
+
+\begin{theorem}
+In the singlet-doublet model with $J,J'\geq0$, and with $a,I,T>0$, if the component $S^1$ has a spontaneous magnetization, then so does the component $I^1$ of the nuclei.
+\end{theorem}
+
+\begin{proof}
+At a given atom, let us replace the term $-aS^1I^1$ by $-tS^1I^1$, with $t\in[0,a]$, and leave the rest unchanged. We denote by $m(t),r(t),e(t)$ the averages of $S^1,I^1,S^1I^1$ at this atom, with a field $h>0$, and we set $D(t)=\int_0^\beta\langle I^1(0)I^1(u)\rangle du$. By Theorem 6.4 the functions $m,r$ are positive and increasing, and by applying the second inequality there to $I^1(0)I^1(u)$ and $S^1(u)$ we obtain:
+$$r'(t)\geq m(t)D(t)-\beta r(t)e(t)$$
+Let us estimate $D$. The inequality after Lemma 7.1, whose proof applies with $I^1$ in the place of both $S^1$ and $B$, gives, with $b=\langle(I^1)^2\rangle$, and since the double commutator is $aS^2I^2$:
+$$D(t)\geq\frac{b^2}{Tb+aI/4}$$
+For $I$ half-integer we have $b\geq\frac{1}{4}$. In general, by comparing with the system where our nucleus is decoupled, the perturbation having norm at most $2aI$, the Jensen inequality gives $b\geq\frac{I(I+1)}{3}e^{-4\beta aI}$. Thus we have $D(t)\geq D_0$, with $D_0>0$ not depending on $\Lambda,h,t$.
+
+On the other hand $|m'(t)|\leq2\beta I$, so with $l=\min\left(a,\frac{m(a)}{4\beta I}\right)$ we have $m(t)\geq\frac{m(a)}{2}$ on $[a-l,a]$. By integrating the above inequality for $r'$ on this interval, and by using $r(t)\leq r(a)$ and $e(t)\leq I$, we obtain:
+$$r(a)\geq\frac{lD_0m(a)}{2(1+\beta Il)}$$
+With $\Lambda\to\mathbb Z^d$ and then $h\to0$ the quantity on the right stays bigger than a positive constant, when there is order in the component $S^1$, and this gives the result.
+\end{proof}
+
+The above estimate was tested by the program {\tt nuclei.py}, on small rings. Observe that the proof uses only the correlation inequalities, so it works for any lattice, and also for the split doublets that we will meet in section 11.
+
+\section{Order for weak exchange}
+
+We have seen in section 6 that when $I$ is a half-integer and $J'=0$, the nuclei create order for any $R>0$. We discuss here the case $0\leq J'\leq J$, with $R$ small. The lowest level of an atom with its nucleus is then a doublet, on which the exchange acts as in the XY model with spin $1/2$, whose order at $d\geq3$ is known from \cite{dls}. However, there are 2 difficulties. The electrons must be eliminated, with errors not depending on the size of $\Lambda$, and the exchange between doublets, of order $Ra^2/\Gamma$ for $a$ small, is much smaller than the energy $a^2/\Gamma$ which separates each doublet from the other nuclear states. We first have:
+
+\begin{lemma}
+In the singlet-doublet model, let $P$ be a product of variables $S^1_x(u),I^1_x(u)$, and $Q$ be a product of variables $S^2_x(u),I^2_x(u)$. Then
+$$|\langle PQ\rangle|\leq\langle P\rangle\langle Q\rangle$$
+with the products being time-ordered, as in Theorem $6.4$.
+\end{lemma}
+
+\begin{proof}
+We use 2 copies of the system, as in the proof of Theorem 6.4. When writing the variables in $Q,Q'$ in terms of $S^{2\pm},I^{2\pm}$, the terms of $Q+Q'$ contain an even number of variables with minus sign, and those of $Q-Q'$ an odd number. Thus $Q+Q'$ and $Q'-Q$ are polynomials with positive coefficients in $S^{2+},-S^{2-},I^{2+},-I^{2-}$, and we obtain:
+$$\langle P\rangle\langle Q\rangle\pm\langle PQ\rangle=\frac{1}{2}\langle(P\pm P')(Q'\pm Q)\rangle\geq0$$
+But this gives the estimate in the statement.
+\end{proof}
+
+We call an operator odd when it changes the parity of the number of excited electrons. For instance $S^1,S^2$ are odd, and $N$, and all the operators of the nuclei, are even. The odd operators see the electrons only via the nuclei, and we have the following estimate:
+
+\begin{lemma}
+Assume $h=0$, $0\leq J'\leq J$, $R\leq1/2$ and $a\leq\Gamma$. If $O$ is an odd product of operators on $n$ atoms, of norm at most $1$, then $|\langle O\rangle|\leq Ka/\Gamma$, with $K$ depending only on $n,I$.
+\end{lemma}
+
+\begin{proof}
+The matrices $S^1,S^2$ generate all the $3\times3$ matrices, and $I^1,I^2$ generate all the matrices of size $2I+1$. Thus $O$ is a combination of finitely many words in $S^1_x,S^2_x,I^1_x,I^2_x$, fixed once for all, each having an odd number of letters $S$. By Lemma 8.1 the average of such a word is at most $\langle P\rangle\langle Q\rangle$, and $P$ or $Q$, say $P$, has an odd number of letters $S$. By Theorem 6.4 we can remove $J'$ and $aS^2I^2$ when estimating $\langle P\rangle$, and we are led to the model with 2 singlets, as in the proof of Theorem 6.5. There the nuclei are classical, giving fields $as_x$ which are at most $aI$ in absolute value, so by the Griffiths inequalities it is enough to estimate the average of an odd product $\sigma_A$ for the electrons, in the field $aI$. By the Gaussian inequalities of Newman \cite{new}, with the field being regarded as an extra spin, this average is at most $|A|\langle\sigma_x\rangle$. But by concavity and Theorem 4.1 we have $\langle\sigma_x\rangle\leq\frac{aI}{\Gamma(1-R)}$, which gives the result.
+\end{proof}
+
+Let us look now more closely at one atom with its nucleus. We assume from now on that $I$ is a half-integer, that $J'=J$ and $h=0$, and we use units where $\Gamma=1$, so that $J_0=R$, and the Hamiltonian of one atom is $H_1=2N-a(S^1I^1+S^2I^2)$. We set:
+$$g=I+\frac{1}{2}\quad,\quad q=I(I+1)-\frac{1}{4}\quad,\quad\lambda=\frac{ga}{\sqrt{1+qa^2}}$$
+
+Let $\Pi$ be the projection on the states of the nucleus with $I^3=\pm1/2$, and let $t^1,t^2$ be the matrices of the spin $1/2$ on these states, extended by $0$, so that $\Pi I^i\Pi=gt^i$. As explained in section 6, for each $m$ the vectors $|0\rangle\otimes|m\rangle$ and $|1\rangle\otimes I^1|m\rangle+|2\rangle\otimes I^2|m\rangle$ span a plane which is invariant under $H_1$. Let $U$ be the rotation in all these planes which takes $|0\rangle\otimes|m\rangle$ to the lowest eigenvector, extended by the identity. We have then:
+
+\begin{proposition}
+With $P=P_0\Pi$ and $E=1-\sqrt{1+qa^2}$, we have $U^*H_1U=2N+E+Y$, with $Y$ commuting with $N$, and with $YP=0$. For $a\leq1$ we have
+$$ca^2(1-P)\leq Y\leq Ka^2\quad,\quad U^*S^iU=S^i+aA^i+O(a^2)\quad,\quad A^i=\frac{1}{2}\sum_j[S^i,K^j]I^j$$
+with $K^i=|i\rangle\langle0|-|0\rangle\langle i|$, and with $c,K>0$ depending only on $I$. Also, $P_0A^iP_0=P_0I^i$, and $PU^*S^iUP=\lambda Pt^i$ for any $a>0$.
+\end{proposition}
+
+\begin{proof}
+With $q_m=I(I+1)-m^2$, the eigenvalues of $H_1$ on our planes are $1\pm\sqrt{1+q_ma^2}$, and on the remaining states $H_1$ equals $2$. Thus on the state $|0\rangle\otimes|m\rangle$ we have:
+$$Y=\sqrt{1+qa^2}-\sqrt{1+q_ma^2}=\frac{a^2(m^2-1/4)}{\sqrt{1+qa^2}+\sqrt{1+q_ma^2}}$$
+This vanishes for $m=\pm1/2$, and is of order $a^2$ otherwise. On the states with $N=1$ we have $Y\geq-E$, which is of order $a^2$ too. As for the other formulas, we have $U=1+\frac{a}{2}\sum_jK^jI^j+O(a^2)$, which gives the expansion of $U^*S^iU$. Since $[S^i,K^j]=2\delta_{ij}P_0-|i\rangle\langle j|-|j\rangle\langle i|$, we have $P_0A^iP_0=P_0I^i$. The last formula follows from the matrix element of $S^1$ computed in the proof of Theorem 6.7.
+\end{proof}
+
+We rotate now all the atoms. The averages below are those of the rotated system, whose Hamiltonian is, with $V$ being the number of atoms, and with $\widetilde S^i=U^*S^iU$:
+$$H=\sum_x(2N_x+E+Y_x)-\frac{J}{2}\sum_{x\sim y}\sum_i\widetilde S^i_x\widetilde S^i_y$$
+
+Lemma 8.2 still applies, because $U=1+O(a)$. We call an operator even at each atom when it commutes with all the $N_x$. In what follows $K$ denotes various constants, depending only on $I,d$. We have the following estimates, for $a$ small:
+
+\begin{proposition}
+Assume $R\leq1/2$, $a\leq1$ and $T\leq R\lambda^2/50$. Then, uniformly in $\Lambda$,
+$$\langle N_x\rangle\leq K(R^2+Ra^2)\quad,\quad\langle1-P_x\rangle\leq KR\quad,\quad|\langle S^i_yM\rangle|\leq K(a^2+Ra)$$
+for any operator $M$ of norm at most $1$, on at most $2d+1$ atoms, which is even at each atom.
+\end{proposition}
+
+\begin{proof}
+For the first estimate, set $n=\langle N_x\rangle$. Since $P_0S^iP_0=0$ we have $P_0\widetilde S^iP_0=O(a)$, so $\widetilde S^i_x\widetilde S^i_y$ becomes $O(a^2)$ when compressed to the states where $x,y$ are both in the state $|0\rangle$, and we obtain $|\langle\widetilde S^i_x\widetilde S^i_y\rangle|\leq K(a^2+\sqrt n)$. By comparing the free energy with the energy $EV$ of the product of the ground states with $m=1/2$, for which the exchange has average $0$, we obtain $2n\leq KR(a^2+\sqrt n)+T\log(6I+3)$. This gives $n\leq K(R^2+Ra^2)$.
+
+For the second estimate, let $H_e$ be the Hamiltonian of the electrons at $a=0$, having free energy $f_e$ per atom, and write $H=H_e+EV+\sum_xY_x+W$, with $W$ being the change in the exchange. The term of order $a$ in $W$ is odd, so by Lemma 8.2 we have $|\langle W\rangle|\leq KRa^2V$. We compare now with the state where the electrons are in the equilibrium state of $H_e$, and all the nuclei in the state $m=1/2$. There the average of $W$ is at most $KRa^2V$ too, by parity, and the one of $Y_x$ is at most $Ka^2\langle N_x\rangle_e\leq Ka^2R$, because the above computation at $a=0$, and at the same temperature $T\leq R\lambda^2/50$, gives $\langle N_x\rangle_e\leq K(R^2+T)\leq KR$. On the other hand, the free energy of $H_e$ in the state of our system is at least $(f_e-T\log(2I+1))V$. We conclude that:
+$$\langle Y_x\rangle\leq KRa^2+T\log(2I+1)\leq KRa^2$$
+Since $Y\geq ca^2(1-P)$, this gives the result.
+
+For the third estimate, we use the fact that in an equilibrium state the average of a commutator with $H$ vanishes, for the operator $K^i_yM$. We have $[2N_y,K^i_yM]=2S^i_yM$. The commutator with $Y$ is $O(a^2)$, the one with $W$ is $O(Ra)$, and the one with the exchange of $H_e$ is $R$ times an odd operator, whose average is at most $KRa$ by Lemma 8.2.
+\end{proof}
+
+We can now formulate our main result in this section, as follows:
+
+\begin{theorem}
+Assume that $I$ is a half-integer, and consider the singlet-doublet model with nearest neighbor exchange on $\mathbb Z^d$, with $d\geq3$. There is $R_0>0$, depending only on $I,d$, such that for $0<R<R_0$, any $a>0$, and any $J'\in[0,J]$, there is order in the component $S^1$ when
+$$T\leq\frac{J_0}{50}\cdot\frac{g^2a^2}{\Gamma^2+qa^2}$$
+with $g=I+1/2$ and $q=I(I+1)-1/4$. Thus, for such $R$, the nuclei create order, no matter what $a>0$ is.
+\end{theorem}
+
+\begin{proof}
+By Theorem 6.4 it is enough to discuss the case $J'=J$. We take $\Gamma=1$, so that the condition is $T\leq R\lambda^2/50$, and $L\geq4$ even. We will apply the inequality after Lemma 7.1, to a certain operator $B$, and for this purpose we must estimate the following quantities:
+$$\Phi=\frac{1}{2}\langle S^1B+BS^1\rangle\quad,\quad\Psi=\langle[B,[H,B]]\rangle$$
+We will show that, when $R\to0$, and uniformly in $a,T,\Lambda$, we have:
+$$\Phi=\frac{\lambda}{4}(1+o(1))\quad,\quad\Psi\leq\frac{R\lambda^2}{8}\left(\sqrt{1+\frac{1}{d}}+o(1)\right)$$
+By using subsequences, it is enough to deal with the case $a\to0$, and with the case $a\geq a_0>0$, the operator $B$ being different in the 2 cases.
+
+Assume first $a\to0$. In the rotated system, where $S^1$ becomes $\widetilde S^1$, we take $B=t^1_x$. By Proposition 8.4 the term $S^1_x$ of $\widetilde S^1_x$ contributes to $\Phi$ with $o(a)$, and the term $aA^1_x$ contributes, after compressing to $P$, with $a\langle g(t^1)^2\rangle=ag/4$, up to $o(a)$. This gives the first formula. As for $\Psi$, since $t^1$ commutes with $Y$ on the state $|0\rangle$, the atomic part contributes with at most $Ka^2\langle N_x\rangle=o(Ra^2)$. The exchange contributes with:
+$$-J\sum_{y\sim x}\sum_i\langle[B,[\widetilde S^i_x,B]]\widetilde S^i_y\rangle$$
+Since $S^i_x$ commutes with $B$, the first operator is $a[B,[A^i_x,B]]+O(a^2)$. When multiplied by $S^i_y$, the first term has average $o(a^2)$, by the third estimate in Proposition 8.4, and so has the second term, because $S^i_y$ vanishes when compressed to the state $|0\rangle$. We are left with the terms of order $a^2$, coming from $A^i_x,A^i_y$, and by compressing to $P_x,P_y$, with an error of order $\sqrt R$, we can replace $A^i$ by $gt^i$. Since $[t^1,[t^2,t^1]]=-t^2$, we obtain:
+$$\Psi=Ja^2g^2\sum_{y\sim x}\langle t^2_xt^2_y\rangle+o(Ra^2)=\frac{Ja^2g^2}{2}\Big\langle\sum_{y\sim x}(t^1_xt^1_y+t^2_xt^2_y)\Big\rangle+o(Ra^2)$$
+Here we have used the symmetry between the 2 components. The sum on the right couples a spin $1/2$ with the total spin of its $2d$ neighbors, which is at most $d$, so its biggest eigenvalue is $\frac{1}{2}\sqrt{d(d+1)}$. With $J=\frac{R}{2d}$ and $\lambda\simeq ga$, this gives the second formula.
+
+Assume now $a\geq a_0$. Here we do not rotate, and we take $B=UPt^1U^*$ at the atom $x$, which is the operator $t^1$ on the ground space of $H_1$, and $0$ elsewhere. This commutes with $H_1$. The distance between the ground energy of $H_1$ and the other levels is bounded from below, so by comparing with the product of the ground states, the average of the projection on the orthogonal of the ground space is at most $K(R+T)\leq KR$, with $K$ depending on $a_0$ too. By Proposition 8.3, compressing $S^i$ to the ground space gives $\lambda t^i$. Since $\lambda$ is bounded from below, both formulas follow as before, by compressing at $x,y$, with errors of order $\sqrt R$.
+
+We can now conclude. Since $\|B\|\leq1/2$, the inequality after Lemma 7.1 gives:
+$$J_0X\geq\frac{R\Phi^2}{T/4+\Psi/4}\geq\frac{2}{\sqrt{1+1/d}+8/50}-o(1)$$
+At $d=3$ the number on the right is $1.5212\ldots$, which is bigger than $G_3=1.5163\ldots$, and when $d$ increases this number increases, while $G_d$ decreases. Thus for $R$ small enough we have $J_0X\geq G_d+\varepsilon$, with $\varepsilon>0$, and we can conclude as in the proof of Theorem 7.8.
+\end{proof}
+
+In the other sense, Theorem 3.1 gives $\chi_1(T)\leq\frac{1}{\Gamma}+\frac{I^2a^2}{T(\Gamma^2+I^2a^2)}$, so by Theorem 6.5 there is no order in $S^1$ when:
+$$T>\frac{J_0}{1-R}\cdot\frac{I^2a^2}{\Gamma^2+I^2a^2}$$
+
+Thus for $R$ small, the ordering temperature is of order $J_0\frac{a^2}{\Gamma^2+a^2}$, for any $a>0$. This is quadratic in $a$ for $a$ small, and of the order of the exchange itself for $a$ big. The formulas used above are verified by the program {\tt small.py}, on small rings. For $I=5/2$ and $a$ small, what is left is the interval between $R_0$, which is not explicit, and $0.148$:
+
+\begin{question}
+For $I$ half-integer and $J'=J$, is there order for all the intermediate values of $R$?
+\end{question}
+
+There is no reason for a different behavior there, both mechanisms being the same, but our estimates lose too much. When $I$ is an integer the situation is different, because at $R$ small the lowest level of an atom with its nucleus is not degenerate, as explained in section 6.
+
+\section{Exchange of arbitrary signs}
+
+In praseodymium metal, and in other metals, the exchange is transmitted by the conduction electrons. This has long range, and changes sign, and the order which appears is modulated in space. We discuss here what remains from our upper bounds in this case. We assume that $J_{xy}=J_{yx}$ are real numbers, translation invariant, with $J_{xx}=0$, and we denote by $J(p)=\sum_yJ_{xy}\cos(p(x-y))$ their Fourier transform, with the following notations:
+$$J_+=\max_pJ(p)\quad,\quad J_-=\min_pJ(p)$$
+
+In mean field theory the wave vector where $J(p)$ is maximal is the one of the order, and this appears when $J_+\chi_1(T)>1$. We have $J_-<0<J_+$, because the average of $J(p)$ is $J_{xx}=0$. In order to have a rigorous result, we use the recent inequality of Ding, Song and Sun \cite{dss}, stating that the truncated correlations of a ferromagnetic Ising model are the biggest without field, no matter what the signs of the field are. This was used by Manai and Warzel \cite{mwa}, for the atoms without nuclei, one by one. Here we apply it to a whole ferromagnetic part of the exchange, whose choice is free, and we obtain:
+
+\begin{theorem}
+Consider the $2$ singlet model with fields $h_x$ of arbitrary signs, and with exchange $J=J_1+J_2$, where $J_1,J_2$ are translation invariant, $J_1\geq0$ has row sums $j_1$, and $J_2$ has arbitrary signs, and extremal values $J_{2+},J_{2-}$. When $(j_1+J_{2+}-J_{2-})\chi_1(T)<1$ the matrix $C_{xy}=d\langle\sigma_x\rangle/dh_y$ satisfies
+$$0\leq C\leq\left(\frac{1}{\chi_1(T)}-j_1+J_{2-}-J_2\right)^{-1}$$
+in the sense of the positivity of matrices. Also, with $\kappa=\left(\frac{1}{\chi_1(T)}-j_1-J_{2+}+J_{2-}\right)^{-1}$ we have $\sum_x\langle\sigma_x\rangle^2\leq\kappa^2\sum_xh_x^2$, and so there is no order, ferromagnetic, antiferromagnetic, or modulated in any way, when $\kappa$ is bounded, uniformly in $\Lambda$.
+\end{theorem}
+
+\begin{proof}
+We follow \cite{mwa}, the method going back to Bauerschmidt and Bodineau \cite{bbo}. Let us cut $[0,\beta]$ in $n$ intervals, as in the proof of Proposition 2.2, so that we have an Ising model. Since $\sigma_x(u)^2=1$, we can replace the matrix $J_2$ by $L=J_2-J_{2-}+\delta$, with $\delta>0$ small, which is positive definite. By writing the exponential of the corresponding term as a Gaussian average, we are led to random fields $\varphi_x(u)$, with the following density:
+$$\exp\left(-\frac{1}{2}\langle\varphi,L^{-1}\varphi\rangle+V(\varphi)\right)$$
+Here $V(\varphi)$ is the logarithm of the partition function of the model with exchange $J_1$, in the field $\varphi_x(u)+h_x$. Its second derivative is the matrix of the truncated correlations. The model with exchange $J_1$ is a ferromagnetic Ising model, so these correlations are positive, and by \cite{dss} they are smaller than those without field. By Theorem 4.1 the rows of the matrix of the latter have sums at most $b$, up to a quantity which vanishes with $n\to\infty$, where $\frac{1}{b}=\frac{1}{\chi_1(T)}-j_1$. Thus the second derivative of $V$ is at most $b$, as a matrix, and since $Lb<1$, the above density is strictly log-concave. By the Brascamp-Lieb inequality \cite{bli}, the covariance of $\varphi$ is at most $(L^{-1}-b)^{-1}$. On the other hand, this covariance is $L+LSL$, with $S$ being the covariance of $\sigma$, and so:
+$$S\leq L^{-1}\left(\left(L^{-1}-b\right)^{-1}-L\right)L^{-1}=\left(\frac{1}{b}-L\right)^{-1}$$
+By applying this to functions not depending on $u$, and with $n\to\infty$, $\delta\to0$, we obtain the estimate for $C$. In particular $0\leq C\leq\kappa$ in any field, and by integrating from $0$ to $h$ we obtain the last estimate.
+\end{proof}
+
+With $J_2=0$ we recover Theorem 4.1, and with $J_1=0$ the condition is $(J_+-J_-)\chi_1(T)<1$, as in \cite{mwa}, with the inverse of the susceptibility at the wave vector $p$ being at least $\frac{1}{\chi_1(T)}+J_--J(p)$. The mixed choices can be better than both. For example, on $\mathbb Z_L\times\mathbb Z_{12}$ consider an exchange $J>0$ between neighbors in the first direction, and $K\cos(\pi r/6)$ at distance $r\neq0$ in the second direction, with $K>0$. By choosing $J_1$ to be the first part, the condition is $(2J+6K)\chi_1(T)<1$, while with $J_1=0$ we have $4J+6K$ in the place of $2J+6K$, and with the sum of the numbers $|J_{xy}|$, which is another possible choice, as we will see below, we have $2J+(3+2\sqrt3)K$.
+
+The condition with $J_1=0$ can be read directly on the magnetic excitations. Indeed, in the simplest theory of these excitations, their energies are $E_p=\Delta\sqrt{1-J(p)/\Gamma}$, see \cite{jma}, and so:
+$$\frac{J_+-J_-}{\Gamma}=\frac{E_{max}^2-E_{min}^2}{\Delta^2}$$
+
+When this quantity is smaller than $1$, our theorem excludes any order above a temperature which is of order $a^2/\Gamma$, exactly as in section 4. When it is bigger than $1$, which is always the case close enough to the threshold, because $J_-<0$, the order is excluded only above a temperature which does not go to $0$ with $a$. For praseodymium metal, the energies measured on the hexagonal sites go from about 1.0 to about 4.1 meV, see \cite{jma}, with $\Delta=3.52$ meV, and the above quantity is about 1.3. Thus the metal is in the second situation, with the order being excluded in this way only above 19 K. It is therefore natural to ask if $J_-$ can be removed from the statement, and the answer here is no, in general:
+
+\begin{proposition}
+There are translation invariant exchanges on the cyclic groups $\mathbb Z_N$, with $N\to\infty$, and a temperature $T$, such that $J_+\chi_1(T)<1$, and such that $\chi_\Lambda\geq\varepsilon N$, with $\varepsilon>0$ not depending on $N$.
+\end{proposition}
+
+\begin{proof}
+Let $N=3n$, and consider the triangles $\{x,x+n,x+2n\}$. We take $J_{xy}=-c$ inside the triangles, with $c=0.99$, and then we add $l/N$ to all the numbers $J_{xy}$ with $x\neq y$, with $l=2.95$. The eigenvalues of $-c$ times the adjacency matrix of the triangles are $c,-2c$, and so $J_+<\max(c,l-2c)=0.99$. We take $T=a=1$, $\Gamma=0.01$ and $I=1/2$, so that $\chi_1(T)\leq1/T=1$, and $J_+\chi_1(T)<1$.
+
+Let $\chi_3$ be the susceptibility per atom of one triangle, with respect to a uniform field. At $\Gamma=0$ the 2 states with all the spins equal have weight $r=e^{-4c}>1/81$ with respect to the 6 other states, which gives $\chi_3=\frac{1+3r}{3+r}$. When $\Gamma>0$, by keeping only the paths without flips, and by using the Golden-Thompson inequality for the partition function, we have:
+$$\chi_3\geq\frac{1}{\cosh^3\Gamma}\cdot\frac{1+3r}{3+r}>0.343>\frac{1}{l}$$
+
+Let $M$ be the sum of all the spins, and let $p(l),p_3(h)$ be the pressures, for our system, and for one triangle in a field $h$, both per atom. Up to a constant, that we include in $p(l)$, our Hamiltonian is the one of independent triangles, minus $\frac{l}{2N}M^2$. Since $\frac{l}{2N}M^2\geq hM-\frac{Nh^2}{2l}$, we have:
+$$p(l)\geq p_3(h)-\frac{h^2}{2l}$$
+But $p_3(h)=p_3(0)+\frac{\chi_3h^2}{2}+O(h^4)$, so by choosing $h$ small we obtain $p(l)\geq p(0)+\delta$, with $\delta>0$ not depending on $N$. Since $p$ is convex, with derivative $\frac{1}{2N^2}\langle M^2\rangle$, we have $\langle M^2\rangle\geq\frac{2\delta}{l}N^2$. Finally, by using $1-\frac{\tanh y}{y}\leq y\tanh y$ as in the proof of Lemma 7.1, passing from $\langle M^2\rangle$ to $N\chi_\Lambda$ costs at most $\frac{1}{4}\langle[M,[H,M]]\rangle\leq\Gamma N$, and we obtain the result.
+\end{proof}
+
+The above exchange depends on $N$. For a fixed summable exchange on $\mathbb Z^d$, whether $J_-$ can be removed is an open question. We will see however at the end of this section that $J_-$ disappears when many atoms interact weakly.
+
+In the singlet-doublet case we have a different result, valid at any temperature, where the cancellations between the various signs are not taken into account:
+
+\begin{theorem}
+Consider the singlet-doublet model with $J_{xy}$ of arbitrary signs, and with $J'_{xy}\geq0$. Then
+$$|\langle S^1_x(0)S^1_y(v)\rangle|\leq\langle S^1_x(0)S^1_y(v)\rangle_{|J|}$$
+with the model on the right being the one with exchange $|J_{xy}|$. In particular there is no order in the component $S^1$, of any type, at $T>T_1$, with $T_1$ computed by using $J_0=\sum_y|J_{xy}|$, assumed to be finite.
+\end{theorem}
+
+\begin{proof}
+We use the doubling method from the proof of Theorem 6.4, with the first copy having the exchange $|J|$, and the second one the exchange $J$. For each pair of atoms we have:
+$$|J|\,bc+J\,b'c'=\frac{|J|+J}{2}\,(bc+b'c')+\frac{|J|-J}{2}\,(bc-b'c')$$
+Here $b=S^1_x$ and $c=S^1_y$, and both terms are polynomials with positive coefficients in $S^{1\pm}$. The rest of the Hamiltonian is the same for the 2 copies, so with $P=S^1_x(0)S^1_y(v)$ we have $\langle P\rangle_{|J|}\pm\langle P\rangle_J=\langle P\pm P'\rangle\geq0$, which gives the first assertion. The same applies to fields $h_x$ of arbitrary signs, replaced by $|h_x|$ in the first copy, and the second assertion follows from Theorem 6.5.
+\end{proof}
+
+Theorem 9.1 and Theorem 9.3 were tested by the program {\tt signed.py}, on random cases with up to 4 atoms, without finding violations. The same program verifies the above numbers for the triangles. Observe that for the exchange transmitted by free electrons, which oscillates and decays as the cube of the distance, the sum of the numbers $|J_{xy}|$ diverges, while $J(p)$ is bounded, so there Theorem 9.1 is the useful one.
+
+As for the existence of the order, we do not know how to prove this for a fixed exchange which changes sign, except when the signs can be removed by rotating the spins, because reflection positivity is lost, and this is a well-known difficulty, already present for classical spins. There is however a limit where everything can be understood, namely the one where each atom interacts weakly with many others. Consider a crystal with $q$ atoms per cell, of any type, with periodic boundary conditions. For the hexagonal sites of praseodymium $q=2$. We consider atoms with a singlet and a doublet, with quantum nuclei, and with the most general exchange between the components $S^1,S^2$, as follows:
+$$-\frac{1}{2}\sum_{xy}\sum_{k,l=1}^2J_{xy}^{kl}S^k_xS^l_y$$
+
+We assume that the matrix $(J_{xy}^{kl})$ is real, symmetric, and translation invariant, with $J_{xx}^{kl}=0$, and we denote by $J_+$ its biggest eigenvalue. We will need the following estimate, for one atom:
+
+\begin{lemma}
+Let $z(h)$ be the partition function of one atom with its nucleus, in a field $h\in\mathbb R^2$ acting on $(S^1,S^2)$. Then we have
+$$T\log\frac{z(h)}{z(0)}\leq\frac{\chi_1'(T)}{2}\,|h|^2$$
+with equality only at $h=0$.
+\end{lemma}
+
+\begin{proof}
+By rotating we can assume that $h=(r,0)$, and we set $p(r)=T\log z(r,0)$. The function $T\log z$ being invariant under rotations, $p'(r)/r$ is its second derivative in the second direction, so it is given by $\int_0^\beta\langle S^2(0)S^2(u)\rangle du$, in the field $r$. When differentiating with respect to $r$ we obtain the covariances of the variables $S^1(v)$ and $S^2(0)S^2(u)$, which are $\leq0$ by Lemma 8.1. Thus $p'(r)/r$ is decreasing, and since it equals $\chi_1'(T)$ at $r=0$, we obtain the estimate. In the case of an equality at some $r>0$ the function $p$ would be quadratic on $[0,r]$, and so everywhere, because it is analytic. But this is impossible, because $p$ grows linearly.
+\end{proof}
+
+We replace now each atom by $n$ atoms, with exchange $\frac{1}{n}J_{xy}^{kl}$ between any 2 atoms at $x,y$. With $m_x^k$ being the average of $S^k$ over the $n$ atoms at $x$, we are interested in the average square of these magnetizations, which is the following quantity:
+$$Q_n=\frac{1}{|\Lambda|}\sum_{x,k}\left\langle(m_x^k)^2\right\rangle$$
+
+The general theory of the mean field models, see \cite{rwe}, gives the pressure with $n\to\infty$, for a given crystal. What we need is an estimate which is uniform in the crystal, as follows:
+
+\begin{theorem}
+In the above setting, for any crystal $\Lambda$, and any exchange, the following happen:
+\begin{enumerate}
+\item If $J_+\chi_1'(T)<1$ then $Q_n\leq K/n$, with $K$ depending only on $T,D,a,I,J_+$.
+\item If $J_+\chi_1'(T)=1$ then $Q_n\to0$ with $n\to\infty$, uniformly in $\Lambda$ and in the exchange.
+\item If $J_+\chi_1'(T)>1$ then $Q_n\geq\varepsilon$ for any $n$, with $\varepsilon>0$ depending only on $T,D,a,I,J_+,q$.
+\end{enumerate}
+Thus, for $I$ half-integer, and with $n\to\infty$, the magnetizations appear exactly at the mean field temperature $T_1'$, computed with $R=J_+/\Gamma$.
+\end{theorem}
+
+\begin{proof}
+We write the Hamiltonian as $H=H_0-\frac{n}{2}\sum J_{xy}^{kl}m_x^km_y^l$. The operators $m_x^k$ are Hermitian, so for any real matrix $P\geq0$ the operator $\sum P_{xy}^{kl}m_x^km_y^l$ is a sum of squares, and so is positive. We denote by $Z$ the partition function. By the Gibbs variational principle, applied to the product of the Gibbs states of the atoms, where the averages of $S^k$ vanish, we have $\log Z\geq n|\Lambda|\log z(0)$.
+
+(1) Let us add to the matrix $J$ the matrix $\delta1$, with $\delta>0$, and set $j=J_++\delta$, with $j\chi_1'(T)<1$. By the above remark the new Hamiltonian is at least $H_0-\frac{nj}{2}\sum(m_x^k)^2$, where the sites $x$ are independent, so with $Z_1$ being the partition function of one site for this latter model, the new partition function is at most $Z_1^{|\Lambda|}$. In order to estimate $Z_1$, let $M=\sum_{i=1}^nS^1_i$, and set:
+$$Z(s,h)=Tr\left(\exp\left(-\beta\sum_iH_i+\frac{\beta sj}{2n}M^2+\beta hM\right)\right)$$
+Here $H_i$ are the Hamiltonians of the atoms, with their nuclei. By Theorem 6.4, whose proof works too with the squares $(S^2_i)^2$, the averages of $(\sum S^1_i)^2$ increase when removing the exchange between the components $S^2$, so by differentiating with respect to $j$, and by symmetry:
+$$\log\frac{Z_1}{z(0)^n}\leq2\log\frac{Z(1,0)}{z(0)^n}$$
+As in the proof of Proposition 9.2, replacing the average of $M^2$ by the mean over $u\in[0,\beta]$ of the averages of $M(0)M(u)$ costs at most $\frac{\beta}{4}\langle[M,[\sum H_i,M]]\rangle\leq\frac{\beta nb_0}{4}$, with $b_0$ being the norm of $[S^1,[H_i,S^1]]$. Thus we have, with $C=\beta^2jb_0/8$:
+$$\frac{\partial Z}{\partial s}\leq\frac{j}{2\beta n}\cdot\frac{\partial^2Z}{\partial h^2}+CZ$$
+This is a heat equation, so by averaging over a Gaussian field $h$ of variance $\frac{(1-s)j}{\beta n}$, and by integrating over $s$, and then by using Lemma 9.4, we obtain, with $g$ being a normal variable:
+$$Z(1,0)\leq e^C\,E\left(z\left(\sqrt{\frac{j}{\beta n}}\,g\right)^n\right)\leq\frac{e^Cz(0)^n}{\sqrt{1-j\chi_1'(T)}}$$
+Now the logarithm of the partition function is convex in $\delta$, with derivative $\frac{\beta n|\Lambda|}{2}Q_n$ at $\delta=0$. By putting everything together we have $\frac{\beta n\delta}{2}Q_n\leq2C-\log(1-j\chi_1'(T))$, which gives the result.
+
+(2) Here $j=J_++\delta$ is bigger than $1/\chi_1'(T)$, but the first estimate of $Z(1,0)$ still holds. By the Laplace method, the logarithm of the average there, divided by $\beta n$, is at most, with $n\to\infty$:
+$$T\log z(0)+\sup_h\left(T\log\frac{z(h)}{z(0)}-\frac{h^2}{2j}\right)$$
+By Lemma 9.4 the above function is at most $\frac{h^2}{2}\left(\frac{1}{J_+}-\frac{1}{j}\right)$, and the points where the supremum is attained converge to $0$ with $\delta\to0$, so this supremum is $o(\delta)$. Thus $\limsup Q_n$ is at most $o(\delta)/\delta$, for any $\delta>0$, and so is $0$.
+
+(3) Let $F(\mu)$ be the minimal free energy of an atom with its nucleus, among the states where $(S^1,S^2)$ has average $\mu\in\mathbb R^2$. This is the Legendre transform of $T\log z$, which is analytic and invariant under rotations, with second derivative $\chi_1'(T)$ at $0$, and so for $\mu$ small:
+$$F(\mu)=F(0)+\frac{|\mu|^2}{2\chi_1'(T)}+O(|\mu|^4)$$
+By translation invariance we can find an eigenvector $v$ for $J_+$, given by a wave vector and by a unit vector in $\mathbb C^{2q}$. We take $\mu_x=\rho\,{\rm Re}(e^{i\theta}v_x)$, with $\rho>0$ small, and with $\theta$ chosen such that $\sum|\mu_x|^2\geq\frac{\rho^2|\Lambda|}{2q}$. By the Gibbs variational principle for the corresponding product state:
+$$T\log Z\geq-n\sum_xF(\mu_x)+\frac{nJ_+}{2}\sum_x|\mu_x|^2$$
+With $\rho$ small, but not depending on $n,\Lambda$, we obtain $T\log Z\geq n|\Lambda|(T\log z(0)+\eta)$, with $\eta>0$. On the other hand, by convexity in the size of the exchange, we have:
+$$T\log Z-n|\Lambda|T\log z(0)\leq\frac{n}{2}\sum J_{xy}^{kl}\langle m_x^km_y^l\rangle\leq\frac{nJ_+}{2}\sum_{x,k}\langle(m_x^k)^2\rangle$$
+We therefore obtain the result, with $\varepsilon=2\eta/J_+$. The last assertion follows from Theorem 6.8.
+\end{proof}
+
+For the 2 singlet model the same proof applies, with $\chi_1$ in the place of $\chi_1'$, and with Lemma 9.4 coming from Proposition 2.3 (3). The program {\tt meanfield.py} verifies this for 3 sites with exchange $-c$ between them, where $J_+=c$ and $J_-=-2c$, and where the signs cannot be all satisfied. With $\Gamma=1$, $c=3/2$ and no nuclei, the limiting temperature is 1.24, while the condition with $J_-$ excludes the order only above 4.42. Here is the quantity $\frac{n}{9}\langle|\sum_xe^{2\pi ix/3}m_x|^2\rangle$, at 1.3 times and at 0.6 times the limiting temperature:
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$n$&1&2&4&6&8&10\\
+\hline
+above&0.432&0.568&0.734&0.842&0.922&0.985\\
+\hline
+below&0.431&0.616&0.944&1.251&1.552&1.852\\
+\hline
+\end{tabular}
+\end{center}
+
+We see that the first numbers increase slowly, being bounded by the above theorem, while the second ones increase linearly with $n$. The estimates in the proof of (1) are verified by the program {\tt replicas.py}, for the doublets. We should mention that in (3) we have an average over the sites, and that some of the sites can have no magnetization, for instance when they are not coupled to the other ones. Also, at $n$ fixed these magnetizations are not always correlated at large distance, as shown by the crystals made of isolated pairs of sites.
+
+In a true crystal there is only one atom at each site, but each atom can have many neighbors. It is convenient to regard the variables $S_x^k$ as forming a vector $S$ with $2|\Lambda|$ components, so that the exchange is $-\frac{1}{2}S^tJS$. The relevant number is then the following one:
+$$\tau=\frac{Tr(J^2)}{|\Lambda|}=\frac{1}{|\Lambda|}\sum_{xy}\sum_{kl}(J_{xy}^{kl})^2$$
+
+When each atom has about $N$ neighbors, with exchange of order $1/N$, this number is of order $1/N$. For the classical spins, the role of this quantity in connection with mean field theory was understood in \cite{bmu}. In our case, we have the following result:
+
+\begin{theorem}
+In the above setting, with one atom at each site, the following happen:
+\begin{enumerate}
+\item If $J_+\chi_1'(T)<1$ then for any projection $P$ of rank $r$, acting on $\mathbb R^{2|\Lambda|}$, we have
+$$\frac{\langle S^tPS\rangle}{|\Lambda|}\leq K\left(\sqrt\tau+\sqrt{\frac{r}{|\Lambda|}}\right)$$
+with $K$ depending only on $T,D,a,I,J_+$.
+\item If $J_+\chi_1'(T)>1$ then there is a projection $P$, given by plane waves, of rank at most $K\tau|\Lambda|$, such that $\langle S^tPS\rangle\geq\varepsilon|\Lambda|$, with $K,\varepsilon>0$ depending only on $T,D,a,I,J_+,q$.
+\end{enumerate}
+Thus, with $\tau\to0$, a positive part of the magnetization is carried by a vanishing proportion of the wave vectors when $J_+\chi_1'(T)>1$, and this does not happen when $J_+\chi_1'(T)<1$.
+\end{theorem}
+
+\begin{proof}
+(1) We choose $\delta>0$ with $j=J_++\delta<1/\chi_1'(T)$, we denote by $J^{pos}$ the positive part of $J$, and we set $A=J^{pos}+\delta P$, so that $J+\delta P\leq A\leq j$. We write $A=\sum_lv_lv_l^t$, and we set $X_l=v_l^tS$, and $d_x=\sum_kA_{xx}^{kk}$. In what follows $K$ denotes various constants, as in the statement. For $t\in[0,1]$ let $W(t)$ be the average, over a Gaussian field $h$ with covariance matrix $\frac{1-t}{\beta}A$, of the partition function $Z_{t,h}$ of the following Hamiltonian, with $H_0$ being the one of the independent atoms:
+$$H=H_0-\frac{t}{2}S^tAS-h^tS$$
+
+By Lemma 9.4 we have $W(0)\leq z(0)^{|\Lambda|}\det(1-\chi_1'(T)A)^{-1/2}$, and so $\log W(0)-|\Lambda|\log z(0)\leq K\,Tr(A)$. As before, by differentiating the Gaussian average, and with $[\,\cdot\,]$ being the average over $h$ with weight $Z_{t,h}$, we obtain:
+$$\frac{d}{dt}\log W=\frac{\beta}{2}\sum_l\left[\langle X_l^2\rangle-\int_0^1\langle X_l(0)X_l(\beta u)\rangle du\right]\leq\frac{\beta^2}{8}\sum_l\left[\langle[X_l,[H,X_l]]\rangle\right]$$
+
+We must estimate the 3 parts of the double commutators. The part of $H_0$ is at most $K\sum_xd_x$, because the operators at different atoms commute. The part of $h$ is at most $K\sum_x|h_x|d_x\leq K|h||d|$. Here, by integrating by parts, we have $[|h|^2]\leq T\,Tr(A)+j\sqrt{|\Lambda|}\,[|h|]$, and so $[|h|]\leq K\sqrt{|\Lambda|}$.
+
+As for the part of the exchange, when the 2 commutators act on the same factor of $S^tAS$, we obtain terms of type $\sum_u(AS)_uB_u$, with $u=(x,k)$ and with $B_u=\sum_l[X_l,[S_u,X_l]]$ having norm at most $Kd_x$. By Cauchy-Schwarz the average is at most $K\langle S^tA^2S\rangle^{1/2}|d|\leq K\sqrt{|\Lambda|}\,|d|$. When the 2 commutators act on different factors, at $x$ and at $y$, the sum over $l$ produces one more matrix element of $A$ between $x$ and $y$, and we obtain at most $K\,Tr(A^2)\leq Kj\,Tr(A)$. Since $Tr(A)=\sum d_x\leq\sqrt{|\Lambda|}\,|d|$, by putting everything together we have:
+$$\log W(1)\leq|\Lambda|\log z(0)+K\sqrt{|\Lambda|}\,|d|$$
+
+Now $W(1)$ is at least the partition function with exchange $J+\delta P$, while with the exchange $J$ the partition function is at least $z(0)^{|\Lambda|}$, as before. By convexity we obtain $\frac{\beta\delta}{2}\langle S^tPS\rangle\leq K\sqrt{|\Lambda|}\,|d|$. Finally, we have $|d|\leq\sqrt{2\,Tr(A^2)}\leq\sqrt{2\,Tr(J^2)}+\delta\sqrt{2r}$, which gives the result.
+
+(2) The proof of Theorem 9.5 (3), with $n=1$, gives $\langle S^tJS\rangle\geq2\eta|\Lambda|$. Let $P$ be the projection on the eigenvectors of $J$ having eigenvalue at least $\eta/2$. Since $S^tS\leq2|\Lambda|$ we have $S^tJS\leq J_+S^tPS+\eta|\Lambda|$, and so $\langle S^tPS\rangle\geq\eta|\Lambda|/J_+$. As for the rank $r$ of $P$, we have $r(\eta/2)^2\leq Tr(J^2)=\tau|\Lambda|$, which gives the result.
+\end{proof}
+
+As an illustration, in (1) we can take for $P$ the projection on a given wave vector, and we conclude that on a big crystal the square of the amplitude of any modulated order is at most $K\sqrt\tau$. The formula of the derivative of $\log W$, and the estimate with the double commutators, are verified by the program {\tt replicas.py}. The number $\tau$ can be read on the magnetic excitations, because with the above formula of their energies, $\tau/\Gamma^2$ is the average over the wave vectors of the number $(1-E_p^2/\Delta^2)^2$, summed over the polarizations. Thus $\tau$ is small when the energies are far from $\Delta$ only in small regions, as is the case with an exchange of long range. For an exchange between nearest neighbors on $\mathbb Z^3$ we have $\tau=J_0^2/6$ for each component, and the above theorem says nothing precise. On a given infinite crystal, with $\tau$ fixed, whether there is an order at one of the wave vectors in (2) remains open.
+
+\section{Numbers for praseodymium metal}
+
+Let us see what our results give for praseodymium metal. We should say from the beginning that our model is a simplified one: in the metal the exchange is of long range and changes sign, and the order is modulated in space. For such an exchange we have the upper bounds in section 9, and Theorem 9.6, which says that when many neighbors are involved the relevant parameter is $R=J_+/\Gamma$, computed at the wave vector of the order, as is done in \cite{jma}. The other numbers below, computed as if the exchange was ferromagnetic, are meant to test the mechanism, and not to describe every detail of the metal.
+
+The atoms on the hexagonal sites have a singlet ground state, then a doublet at $D=3.52$ meV, that is, 40.8 K. According to \cite{jma}, $R=0.92$, and with $c$ being the susceptibility of one atom, $Ac=0.026$. We obtain $c=0.49$ ${\rm K}^{-1}$, and the scale of nuclear ordering is:
+$$CA^2c=\frac{35}{12}\cdot0.0525^2\cdot0.49=3.94\ {\rm mK}$$
+
+We denote by $T_G'$ and $T_1'$ the temperatures where $J_0\chi_1'(T)$ equals $G$, and $1$, which are unique by Theorem 6.8. The second one is the temperature where the disordered phase becomes unstable, in mean field theory. Here are the values, computed with the programs {\tt oneatom.py} and {\tt doublet.py}:
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+\hline
+$R$&0.1&0.3&0.5&0.7&0.8&0.9&0.92&0.95\\
+\hline
+$T_G'$ (mK)&0.29&1.22&2.34&3.88&4.94&6.32&6.65&7.19\\
+\hline
+$T_1'$ (mK)&0.52&2.06&4.46&9.80&16.4&36.0&45.7&74.9\\
+\hline
+$T_1$ (mK)&0.90&2.62&5.08&10.5&17.1&36.7&46.5&75.8\\
+\hline
+\end{tabular}
+\end{center}
+
+There is no order in $S^1$ above $T_1$, for any $J'\geq0$, and there is order below $T_G'$, when $J'=0$. We see that the rigorous upper bound $T_1$ is very close to the mean field value $T_1'$, except for $R$ small. In particular, with $R=J_+/\Gamma=0.92$ and with the true exchange of the metal, having any range and any signs, the order appears in the limit at $T_1'=45.7$ mK, by Theorem 9.5 and Theorem 9.6, when each atom interacts weakly with many others. When both components are coupled, with $0\leq J'\leq J$ on the cubic lattice, we know from Theorem 7.8 that there is order below 3.43 mK. Here is the general picture, on a logarithmic scale:
+
+\begin{center}
+\begin{tikzpicture}[xscale=8.5,yscale=.7]
+\draw[->] (0,-1.25) -- (1.24,-1.25) node[right] {$R$};
+\draw[->] (0,-1.25) -- (0,4.6) node[above] {$T$};
+\foreach \y/\t in {-1/0.1 mK,0/1 mK,1/10 mK,2/100 mK,3/1 K,4/10 K} \draw (.008,\y) -- (-.008,\y) node[left] {\small\t};
+\foreach \x in {0.2,0.4,0.6,0.8,1} \draw (\x,-1.18) -- (\x,-1.32) node[below] {\small\x};
+\draw[brown,dashed] (0,1.70) -- (1.2,1.70);
+\node[brown,above] at (.2,1.70) {\small 50 mK};
+\draw[magenta,very thick] plot coordinates {(0.020,-0.764) (0.050,-0.354) (0.100,-0.046) (0.200,0.240) (0.300,0.418) (0.400,0.566) (0.500,0.706) (0.600,0.853) (0.700,1.020) (0.800,1.232) (0.850,1.373) (0.900,1.565) (0.940,1.798) (0.970,2.105) (0.985,2.407) (0.993,2.730) (0.997,3.077) (0.999,3.484) (1.000,3.693) (1.002,3.782) (1.005,3.838) (1.010,3.888) (1.020,3.948) (1.050,4.042) (1.100,4.128) (1.163,4.199)};
+\draw[blue,very thick] plot coordinates {(0.050,-0.922) (0.100,-0.532) (0.200,-0.132) (0.300,0.085) (0.400,0.241) (0.500,0.369) (0.600,0.482) (0.700,0.588) (0.800,0.693) (0.900,0.801) (1.000,0.915) (1.100,1.042) (1.163,1.133)};
+\node[magenta] at (.62,3.3) {no order};
+\node[blue] at (.78,-.3) {order};
+\node[magenta,right] at (1.165,4.2) {$T_1$};
+\node[blue,right] at (1.165,1.13) {$T_G'$};
+\end{tikzpicture}
+
+{\small The upper bound $T_1$ (magenta) and the lower bound $T_G'$ for $J'=0$ (blue), for praseodymium.}
+\end{center}
+
+The upper bound can be read in the other sense, as an information on the exchange. Indeed, for a ferromagnetic exchange there can be order at a temperature $T$ only if $R\geq\frac{1}{\Gamma\chi_1(T)}$, and we obtain the following values:
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+$T$ (mK)&42&50&60\\
+\hline
+minimal $R$&0.9119&0.9253&0.9373\\
+\hline
+\end{tabular}
+\end{center}
+
+The heat capacity measurements in \cite{lmp} gave 25-30 mK, then the value 42 mK was found in \cite{efm}, see \cite{jeb}, and the neutrons gave 50-60 mK in \cite{bjw}. Thus, within our model, $R=0.92$ is compatible with the second value, and slightly too small for the third one. It is interesting to note that a different estimate, from the scattering above 1 K, gave $R=0.935$ in \cite{jea}, corresponding there to 60 mK, and this is very close to the last number in our table.
+
+Let us look as well at the size of the magnetic moments. In the ordered phase, the mean field theory of the singlet-doublet atom with its nucleus replaces the exchange by a field $J_0m$ acting on $S^1$, with $m=\langle S^1\rangle$ to be found, by diagonalizing matrices of size 18. The electronic moment is $\frac{4}{5}\sqrt{10}\,m$, in Bohr magnetons, with $\frac{4}{5}$ being the Land\'e factor. The program {\tt metal.py} gives, for the electronic moment, and for the polarization $\langle I^1\rangle/I$ of the nuclei:
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$T$ (mK)&0&8&20&30&40&50\\
+\hline
+moment, $R=0.92$&0.51&0.51&0.46&0.38&0.24&0\\
+\hline
+moment, $R=0.94$&0.59&0.58&0.55&0.50&0.43&0.32\\
+\hline
+nuclei, $R=0.92$&1&0.99&0.87&0.68&0.40&0\\
+\hline
+nuclei, $R=0.94$&1&1&0.91&0.78&0.62&0.42\\
+\hline
+\end{tabular}
+\end{center}
+
+The measured electronic moment is about 0.4 at 30 mK, see \cite{jma}, and the measured saturation value is $0.54\pm0.10$, assuming that there are 3 domains with equal populations, see \cite{mce}, with 0.6 being the theoretical value there. The saturation is almost reached at 8 mK, see \cite{mss,ssm}. Here is the picture:
+
+\begin{center}
+\begin{tikzpicture}[xscale=.13,yscale=4.8]
+\draw[->] (0,0) -- (70,0) node[right] {\small $T$ (mK)};
+\draw[->] (0,0) -- (0,.72) node[above] {\small moment};
+\foreach \x in {10,20,30,40,50,60} \draw (\x,.012) -- (\x,-.012) node[below] {\small\x};
+\foreach \y in {0.2,0.4,0.6} \draw (.6,\y) -- (-.6,\y) node[left] {\small\y};
+\draw[blue,very thick] plot coordinates {(0,.509) (1.0,0.509) (3.0,0.509) (5.0,0.509) (7.0,0.508) (9.0,0.505) (11.0,0.500) (13.0,0.494) (15.0,0.486) (17.0,0.477) (19.0,0.467) (21.0,0.455) (23.0,0.442) (25.0,0.428) (27.0,0.411) (29.0,0.393) (31.0,0.372) (33.0,0.349) (35.0,0.323) (37.0,0.294) (39.0,0.260) (41.0,0.219) (43.0,0.168) (45.0,0.088) (45.5,0.050) (45.7,0.020) (45.75,0)};
+\draw[magenta,very thick] plot coordinates {(0,.585) (1.0,0.585) (3.0,0.585) (5.0,0.585) (7.0,0.584) (9.0,0.582) (11.0,0.579) (13.0,0.575) (15.0,0.570) (17.0,0.564) (19.0,0.557) (21.0,0.549) (23.0,0.540) (25.0,0.530) (27.0,0.519) (29.0,0.508) (31.0,0.495) (33.0,0.482) (35.0,0.467) (37.0,0.451) (39.0,0.434) (41.0,0.416) (43.0,0.397) (45.0,0.376) (45.5,0.371) (45.7,0.368) (50.0,0.316) (55.0,0.241) (58.0,0.182) (59.5,0.143) (61.0,0.089) (62.5,0.000)};
+\fill[brown] (30,.4) ellipse (.75 and .0163);
+\fill[brown] (8,.54) ellipse (.75 and .0163);
+\draw[brown,thick] (8,.44) -- (8,.64) (7,.44) -- (9,.44) (7,.64) -- (9,.64);
+\node[blue] at (38,.12) {\small $R=0.92$};
+\node[magenta] at (57,.36) {\small $R=0.94$};
+\end{tikzpicture}
+
+{\small Electronic moment, in Bohr magnetons: mean field curves, and measured values (brown).}
+\end{center}
+
+We see that the data are compatible with $R$ between $0.92$ and $0.94$, and that their precision does not allow to say more. This is the same range as the one coming from the ordering temperature.
+
+Our results take the hyperfine coupling as being the only help that the electrons have. In the metal, magnetic impurities can help too, and in the neutron data the order is preceded by a broad peak, seen at much higher temperatures, whose nature is not fully understood \cite{bjw,mss}. Our theorems do not say what this peak is, but they say when a true order is possible, in our model with ferromagnetic exchange:
+
+\begin{theorem}
+In the singlet-doublet model with $D=3.52\times11.6045$ K, $a=0.0525\sqrt{10}$ K and $I=5/2$, with any lattice and any exchange $J,J'\geq0$, the order in the component $S^1$ at $50$ mK is possible only if $R>0.925$, and the order at $60$ mK only if $R>0.937$.
+\end{theorem}
+
+\begin{proof}
+By Theorem 6.5 there is no order at $T>T_1$, with $T_1$ increasing with $R$, by Theorem 3.1. By solving $T_1=50$ mK and $T_1=60$ mK, with the program {\tt signs.py}, we obtain the values $0.92534\ldots$ and $0.93732\ldots$, which are bigger than those in the statement.
+\end{proof}
+
+\section{Squeezed metal and compounds}
+
+When praseodymium metal is squeezed along an $a$ axis, the doublet splits, one of its levels goes down, and the electrons get closer to the threshold. The metal passes this threshold at about 0.7 kbar, as computed in \cite{jma} with all the levels of the atoms, the computation with a singlet and a doublet only giving there 1.5 kbar, and at 800 bars it orders at 7.5 K, with a longitudinal structure, as shown in \cite{msv}. This is the ideal place for studying the behavior near $R=1$, with a very pure element, and with a parameter which can be changed continuously.
+
+In order to discuss this, we replace the term $DN$ by $D_1P_1+D_2P_2$, with $P_i=|i\rangle\langle i|$ as before. Our results extend to this case, as follows:
+
+\begin{theorem}
+Consider the singlet-doublet model with the doublet split, having energies $D_1,D_2>0$.
+\begin{enumerate}
+\item With $\Gamma=D_1/2$, there is no order in the component $S^1$ at $T>T_1$, for any lattice, and any exchange $J,J'\geq0$.
+\item When $J'=0$, with nearest neighbor exchange on $\mathbb Z^d$, with $d\geq3$, there is order when $J_0\chi_1'(T)>G_d$, with $\chi_1'$ being computed with $D_1,D_2$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Lemma 6.3 was proved for arbitrary $D_1,D_2$, so Theorem 6.4 holds. In the proof of Theorem 6.5 the level $|2\rangle$ is still inert, after removing $J'$ and $aS^2I^2$, and the 2 other levels give the 2 singlet model, with $\Gamma=D_1/2$. This gives (1). As for (2), the operator $-D_1P_1-D_2P_2$ has entries $\geq0$ outside the diagonal, in the basis where $S^1$ is diagonal, so the proof of Theorem 6.6 applies.
+\end{proof}
+
+For the numbers, we assume that the splitting is proportional to the pressure $P$, with $J$ being constant, and we fix the scale by asking that $R=1$ at the critical pressure $P_c$. This gives:
+$$D_1=D\left(1-0.08\,\frac{P}{P_c}\right)\quad,\quad D_2=D\left(1+0.08\,\frac{P}{P_c}\right)$$
+
+Here are the values of the bounds, and of the mean field ordering temperature, the function $\chi_1'$ being decreasing in all these cases, as verified numerically, first with the nuclei, and then for the electrons alone, computed with the program {\tt metal.py}:
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+\hline
+$P/P_c$&0&0.25&0.5&0.75&0.9&0.95&1&1.143\\
+\hline
+$R$&0.920&0.939&0.958&0.979&0.991&0.996&1&1.013\\
+\hline
+$T_G'$ (mK)&6.6&7.2&7.7&8.3&8.8&8.9&9.1&9.5\\
+\hline
+mean field (mK)&46&62&94&190&466&892&4494&7109\\
+\hline
+$T_1$ (mK)&47&63&95&191&471&910&4619&7342\\
+\hline
+electrons alone (mK)&0&0&0&0&0&0&0&7090\\
+\hline
+\end{tabular}
+\end{center}
+
+With $P_c=0.7$ kbar, the last column corresponds to 800 bars. The mean field value there, 7.1 K, is quite close to the measured one, 7.5 K. However, the measured value is slightly above our upper bound, 7.34 K, so with these numbers our model does not allow it. Allowing 7.5 K needs $P/P_c>1.1605$, that is, $P_c<0.6894$ kbar instead of 0.7, and this shows how sensitive everything is to the calibration of the pressure. At 800 bars the nuclei play almost no role. At normal pressure they are everything, and in between, the measured ordering temperature grows by a factor between 125 and 150. Here is the picture:
+
+\begin{center}
+\begin{tikzpicture}[xscale=6.6,yscale=1.1]
+\draw[->] (0,.5) -- (1.62,.5) node[right] {\small $P/P_c$};
+\draw[->] (0,.5) -- (0,4.4) node[above] {\small $T$};
+\foreach \y/\t in {1/10 mK,2/100 mK,3/1 K,4/10 K} \draw (.01,\y) -- (-.01,\y) node[left] {\small\t};
+\foreach \x in {0.25,0.5,0.75,1,1.25,1.5} \draw (\x,.55) -- (\x,.45) node[below] {\small\x};
+\draw[brown,dashed] (1,.5) -- (1,4.2);
+\draw[magenta,very thick] plot coordinates {(0.00,1.667) (0.10,1.715) (0.20,1.768) (0.30,1.828) (0.40,1.897) (0.50,1.978) (0.60,2.076) (0.70,2.202) (0.75,2.281) (0.80,2.378) (0.85,2.501) (0.90,2.673) (0.93,2.822) (0.96,3.048) (0.98,3.313) (0.99,3.536) (1.00,3.665) (1.01,3.712) (1.02,3.740) (1.04,3.778) (1.07,3.813) (1.14,3.866) (1.25,3.912) (1.40,3.954) (1.50,3.975)};
+\draw[blue,very thick] plot coordinates {(0.00,0.823) (0.10,0.835) (0.20,0.848) (0.30,0.861) (0.40,0.874) (0.50,0.887) (0.60,0.901) (0.70,0.914) (0.75,0.921) (0.80,0.928) (0.85,0.935) (0.90,0.942) (0.93,0.947) (0.96,0.951) (0.98,0.954) (0.99,0.955) (1.00,0.957) (1.01,0.958) (1.02,0.960) (1.04,0.963) (1.07,0.967) (1.14,0.978) (1.25,0.994) (1.40,1.017) (1.50,1.033)};
+\fill[brown] (0,1.74) ellipse (.0118 and .0709);
+\fill[brown] (1.143,3.875) ellipse (.0118 and .0709);
+\node[magenta] at (.5,3) {\small no order};
+\node[blue] at (.6,1.25) {\small order for $J'=0$};
+\end{tikzpicture}
+
+{\small The bounds $T_1$ (magenta) and $T_G'$ (blue) for the squeezed metal, and measured values (brown).}
+\end{center}
+
+The first prediction concerns moderate pressures, where mean field theory is still reliable: at half of the critical pressure, the ordering temperature should be about 2 times bigger than at normal pressure. The second question concerns the threshold, $P=P_c$. Here the bounds are far from each other, and this is precisely where the predictions differ:
+
+(1) In mean field theory, the ordering temperature is 4.5 K. There is no order above 4.62 K, by the above theorem, with our normalization of $P_c$.
+
+(2) The heuristics from section 5 suggests the quantity $\Gamma(Ca^2/\Gamma^2)^{1/3}$, up to a constant, and up to logarithms. With the above numbers, this quantity is 1.2 K. In the spherical version, where the constant and the logarithms are known, and with $R$ being at the threshold there, we obtain 1.3 K, by using the program {\tt spherical.py}.
+
+(3) The estimate in \cite{evo} suggests $\Gamma(Ca^2/\Gamma^2)^{2/3}$, up to a constant. This quantity is 0.07 K.
+
+Thus, measuring the ordering temperature of the squeezed metal between 0 and 800 bars, below 5 K, would tell which of these scales is the good one. There are some cautions to be made here. A measurement at fixed $A$ does not give the exponent of $A$, and the constants in front are not known. Also, in the stress computation above the threshold is the mean field one, $R=1$, while the one in section 5 is the true threshold of the electrons. Finally, praseodymium is a metal, and the conduction electrons, by damping the soft modes, could change the exponent.
+
+Let us discuss now the compounds. Among them, ${\rm PrSb}$ passes the threshold at 3 GPa, see \cite{mvy}. As for ${\rm PrCu}_2$, whose electronic levels are all singlets, this orders at 54 mK at normal pressure \cite{abm}, and at much higher temperatures above 12 kbar, see \cite{swo}, so the model in section 2 is the natural one. As an illustration, with the values used in \cite{tha}, which correspond to $\Delta=2.9$ K and $m=0.57$ in our notations, the order at 54 mK requires $R\geq0.969$, so this compound would be even closer to the threshold than the metal. This is for a ferromagnetic exchange. The true order there is modulated, and incommensurate \cite{kar}, and $R$ becomes $J_+/\Gamma$ in the limit of many neighbors, as in Theorem 9.6. However, the energy of the first excited level is not known precisely, and the crystal is deformed below 7.6 K, which can change the picture.
+
+The compound ${\rm PrNi}_5$ is at the other end, far from the threshold. Its nuclei order ferromagnetically at $0.40\pm0.02$ mK, see \cite{kub}, with the moments in the basal plane \cite{smk}. As the exchange is ferromagnetic, and the lattice is simple, with one praseodymium atom per cell, this is the best place for testing our bounds. The lattice is however the simple hexagonal one, and we will need:
+
+\begin{theorem}
+Consider the singlet-doublet model on $\mathbb Z^3$, with $a>0$, $J'=0$, and with $J_{xy}\geq0$ translation invariant and summable, satisfying $J_{x,x\pm e_i}\geq J_i>0$, for $i=1,2,3$. Then there is order when $\chi_1'(T)>W(J_1,J_2,J_3)$, where $W(J_1,J_2,J_3)$ is the average over $p\in[0,2\pi]^3$ of the function:
+$$\frac{1}{2\sum_iJ_i(1-\cos p_i)}$$
+Thus, when $I$ is a half-integer, there is order at low temperature, for any such exchange.
+\end{theorem}
+
+\begin{proof}
+By Theorem 6.4 the magnetization can only decrease when we replace the exchange by the one given by $J_1,J_2,J_3$, between nearest neighbors. For this latter exchange the proof of Proposition 4.5 applies, the reflections being in planes orthogonal to the coordinate axes, and gives $\chi(p)\leq\left(2\sum_iJ_i(1-\cos p_i)\right)^{-1}$. We can then conclude as in the proof of Theorem 6.6. The last assertion holds because for $I$ half-integer $\chi_1'(T)\to\infty$ with $T\to0$, as in the proof of Theorem 6.7.
+\end{proof}
+
+The simple hexagonal lattice is $\mathbb Z^3$ with bonds in the directions $\pm e_1,\pm e_2,\pm(e_1+e_2)$, in the basal plane, and $\pm e_3$. With equal exchange $J$ over these 8 bonds, the condition is $J_0\chi_1'(T)>8JW(J,J,J)=\frac{4G}{3}=2.0218\ldots$, instead of $G=1.5163\ldots$ for the cubic lattice. When the bonds $\pm e_3$ are between 2 times weaker and 4 times stronger than the other ones, the constant changes only between $1.967$ and $2.188$.
+
+The measured quantities are the enhancement factor $1+K$ of the magnetic field at the nucleus, and the total exchange $J^N$ between the nuclei, with the energy being $-\frac{1}{2}\sum J^N_{xy}I_x\cdot I_y$. In mean field theory, which is what is usually used for interpreting such measurements, we have
+$$K=\frac{\nu Ac}{1-R}\quad,\quad J^N=\frac{A^2cR}{1-R}$$
+where $c$ is as before the susceptibility of one atom, and $\nu=859$ is the ratio between $g_J\mu_B$ and $g_N\mu_N$. In \cite{kub} it was found that $1+K=12.2\pm0.5$, and $J^N=0.20\pm0.04$ mK, and according to \cite{asd} we have $1+K=14.5$ in the basal plane, and $7.0$ along the $c$ axis. These 2 numbers determine $R$ and $a^2/\Gamma=A^2c$, and then all our bounds. The energy $2\Gamma$ of the excited level plays almost no role, as long as it is much bigger than the temperature, and we take $\Gamma=19$ K. The program {\tt compounds.py} gives the following values, in mK, with the lower bounds rounded down, and the upper bounds rounded up:
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$1+K$&$J^N$&$R$&$a^2/\Gamma$&lower bound&mean field&upper bound\\
+\hline
+12.2&0.16&0.23&0.525&0.24&0.58&0.79\\
+\hline
+12.2&0.20&0.29&0.485&0.29&0.71&0.92\\
+\hline
+12.2&0.24&0.35&0.445&0.34&0.84&1.03\\
+\hline
+14.5&0.16&0.19&0.665&0.24&0.59&0.84\\
+\hline
+14.5&0.20&0.24&0.625&0.30&0.73&0.98\\
+\hline
+14.5&0.24&0.29&0.585&0.35&0.86&1.10\\
+\hline
+\end{tabular}
+\end{center}
+
+Here the lower bound is the one for the hexagonal lattice, with equal exchange over the 8 bonds, and with one component coupled. The upper bound is $T_1$, for the order in $S^1$, on any lattice, with any ferromagnetic exchange $J,J'\geq0$, and the mean field value is $T_1'$. The measured value, 0.40 mK, falls between the 2 bounds, for all the values of the constants. As cautions, the constants were extracted by using mean field theory, and in the crystal both components in the plane are coupled, a case where we do not have a good lower bound. Also, the measurements in \cite{kmb} indicate a Curie constant which is bigger than expected, by about 30\%, when compared to the saturation. With this in mind, the mechanism seems to work quantitatively for ${\rm PrNi}_5$ too, at a temperature which is more than 100 times lower than for the metal. We should mention too that the ordering temperature was already estimated in \cite{kwg}, before being measured, from the nuclear magnetic resonance. We also see that mean field theory overestimates here the ordering temperature by a factor of about 1.8. This is in agreement with what we proved, the atoms having few neighbors here, and it is in contrast with the metal.
+
+We can compare as well the 2 materials. In ${\rm PrNi}_5$ the number $R$ is about 0.3, the lower bound and the upper bound are at a factor 3 from each other, and in the middle there are both the measurement and the mean field value. In the metal $R$ is about 0.92, and the upper bound is the one which is close to the measurement. Another compound of this type is ${\rm PrCu}_6$, where the nuclei order at 2.5 mK, see \cite{bab}, and it would be interesting to have the values of $K$ and $J^N$ there.
+
+Here is the picture, at $1+K=12.2$, with the rectangle being the measured values, with their errors:
+
+\begin{center}
+\begin{tikzpicture}[xscale=34,yscale=3.6]
+\draw[->] (.09,0) -- (.312,0) node[right] {\small $J^N$ (mK)};
+\draw[->] (.09,0) -- (.09,1.27) node[above] {\small $T$ (mK)};
+\foreach \x in {0.1,0.15,0.2,0.25,0.3} \draw (\x,.02) -- (\x,-.02) node[below] {\small\x};
+\foreach \y in {0.2,0.4,0.6,0.8,1} \draw (.091,\y) -- (.089,\y) node[left] {\small\y};
+\fill[brown] (.16,.38) rectangle (.24,.42);
+\draw[blue,very thick] plot coordinates {(0.10,0.144) (0.12,0.179) (0.14,0.212) (0.16,0.243) (0.18,0.271) (0.20,0.297) (0.22,0.320) (0.24,0.341) (0.26,0.359) (0.28,0.375) (0.30,0.388)};
+\draw[brown,thick,dashed] plot coordinates {(0.10,0.363) (0.12,0.439) (0.14,0.512) (0.16,0.582) (0.18,0.649) (0.20,0.714) (0.22,0.777) (0.24,0.838) (0.26,0.898) (0.28,0.957) (0.30,1.014)};
+\draw[magenta,very thick] plot coordinates {(0.10,0.560) (0.12,0.642) (0.14,0.717) (0.16,0.786) (0.18,0.852) (0.20,0.913) (0.22,0.972) (0.24,1.029) (0.26,1.083) (0.28,1.136) (0.30,1.187)};
+\node[magenta] at (.15,1.05) {\small no order};
+\node[blue] at (.25,.17) {\small order for $J'=0$};
+\node[brown,right] at (.3,1.014) {\small mean field};
+\end{tikzpicture}
+
+{\small The bounds for ${\rm PrNi}_5$, and the measured ordering temperature.}
+\end{center}
+
+As a last result, let us discuss the numerical verification of our estimates, by exact diagonalization on small tori. The programs are {\tt clusters.py} for the 2 singlet model, and {\tt doublet.py} and {\tt both.py} for the singlet-doublet model, and we have:
+
+\begin{theorem}
+Each of the following inequalities holds on any torus $\Lambda$, under its own assumptions: the upper bounds, and the lower bounds for the local susceptibility, in sections $4$ and $6$, the infrared bounds, with $L$ even, and the estimate in Lemma $7.1$. Numerically, no violation appears, in $120$ cases for the $2$ singlet model, in $147$ cases for the singlet-doublet model with $J'=0$, compared with $J'=J$, and in $219$ cases for the singlet-doublet model with $0\leq J'\leq J$.
+\end{theorem}
+
+\begin{proof}
+The first assertion follows from the proofs of these results, where the size of the torus and the dimension played no role, the pairs of neighbors on the tori of side $2$ being counted twice. The second assertion is the output of the programs, for up to 8 atoms in the first case, and up to 4 atoms in the other 2 cases, including rings with 3 atoms, where the infrared bound was not tested, and with $I\leq5/2$. The formulas in the proofs of Lemma 6.2 and Lemma 6.3 are verified by the program {\tt signs.py}, and the signs there by the program {\tt doublet.py}, on random products.
+\end{proof}
+
+There are many questions left. For the metal, the main one is to prove that there is order for a fixed exchange, changing sign, and producing an incommensurate structure. Here we have the upper bounds in section 9, and Theorem 9.6 in the limit of many neighbors, but no infrared bounds are known. For ${\rm PrNi}_5$, both components in the plane are coupled, and it would be interesting to have lower bounds for this case, on the hexagonal lattice, which are close to the measured value. Finally, there is the question of the behavior at the threshold, which is common to the metal, and to all the compounds passing it, and which was solved here only for the spherical version.
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{and} K. Andres, Combined electron-nuclear magnetic-ordering phenomena in singlet-ground-state systems, \emph{Phys. Rev. B} \textbf{7} (1973), 4295-4300.
+\bibitem{abm} K. Andres, E. Bucher, J.P. Maita and A.S. Cooper, Observation of cooperative nuclear magnetic order in ${\rm PrCu}_2$ below 54 mK, \emph{Phys. Rev. Lett.} \textbf{28} (1972), 1652-1655.
+\bibitem{asd} K. Andres, P.H. Schmidt and S. Darack, Hyperfine enhanced nuclear cooling to 1.3 mK in ${\rm PrNi}_5$, \emph{AIP Conf. Proc.} \textbf{24} (1975), 238.
+\bibitem{bab} J. Babcock, J. Kiely, T. Manley and W. Weyhmann, Nuclear magnetic ordering in ${\rm PrCu}_6$ at 2.5 mK, \emph{Phys. Rev. Lett.} \textbf{43} (1979), 380-383.
+\bibitem{bmu} A. Basak and S. Mukherjee, Universality of the mean-field for the Potts model, \emph{Probab. Theory Related Fields} \textbf{168} (2017), 557-600.
+\bibitem{bbo} R. Bauerschmidt and T. Bodineau, A very simple proof of the LSI for high temperature spin systems, \emph{J. Funct. Anal.} \textbf{276} (2019), 2582-2588.
+\bibitem{blu} C. Benassi, B. Lees and D. Ueltschi, Correlation inequalities for the quantum XY model, \emph{J. Stat. Phys.} \textbf{164} (2016), 1157-1166.
+\bibitem{bka} T.H. Berlin and M. Kac, The spherical model of a ferromagnet, \emph{Phys. Rev.} \textbf{86} (1952), 821-835.
+\bibitem{bjo} J.E. Bj\"ornberg, Infrared bound and mean-field behaviour in the quantum Ising model, \emph{Comm. Math. Phys.} \textbf{323} (2013), 329-366.
+\bibitem{bju} J.E. Bj\"ornberg and D. Ueltschi, Reflection positivity and infrared bounds for quantum spin systems, {\color{black}\mbox{arXiv:2204.12896}} (2022).
+\bibitem{bjw} H. Bjerrum M\o ller, J.Z. Jensen, M. Wulff, A.R. Mackintosh, O.D. McMasters and K.A. Gschneidner, Hyperfine interactions, magnetic impurities, and ordering in praseodymium, \emph{Phys. Rev. Lett.} \textbf{49} (1982), 482-485.
+\bibitem{bde} H.W.J. Bl\"ote and Y. Deng, Cluster Monte Carlo simulation of the transverse Ising model, \emph{Phys. Rev. E} \textbf{66} (2002), 1-8.
+\bibitem{bli} H.J. Brascamp and E.H. Lieb, On extensions of the Brunn-Minkowski and Pr\'ekopa-Leindler theorems, \emph{J. Funct. Anal.} \textbf{22} (1976), 366-389.
+\bibitem{dss} J. Ding, J. Song and R. Sun, A new correlation inequality for Ising models with external fields, \emph{Probab. Theory Related Fields} \textbf{186} (2023), 477-492.
+\bibitem{dls} F.J. Dyson, E.H. Lieb and B. Simon, Phase transitions in quantum spin systems with isotropic and nonisotropic interactions, \emph{J. Stat. Phys.} \textbf{18} (1978), 335-383.
+\bibitem{evo} H. Eisenlohr and M. Vojta, Limits to magnetic quantum criticality from nuclear spins, \emph{Phys. Rev. B} \textbf{103} (2021), 064405.
+\bibitem{efm} M. Eriksen, E.M. Forgan, C.M. Muirhead and R.C. Young, \emph{J. Phys. F} \textbf{13} (1983), 929.
+\bibitem{fbr} H. Falk and L.W. Bruch, Susceptibility and fluctuation, \emph{Phys. Rev.} \textbf{180} (1969), 442-444.
+\bibitem{fil} J. Fr\"ohlich, R. Israel, E.H. Lieb and B. Simon, Phase transitions and reflection positivity I, \emph{Comm. Math. Phys.} \textbf{62} (1978), 1-34.
+\bibitem{fss} J. Fr\"ohlich, B. Simon and T. Spencer, Infrared bounds, phase transitions and continuous symmetry breaking, \emph{Comm. Math. Phys.} \textbf{50} (1976), 79-95.
+\bibitem{gal} G. Gallavotti, A proof of the Griffiths inequalities for the X-Y model, \emph{Stud. Appl. Math.} \textbf{50} (1971), 89-92.
+\bibitem{gin} J. Ginibre, General formulation of Griffiths' inequalities, \emph{Comm. Math. Phys.} \textbf{16} (1970), 310-328.
+\bibitem{gr1} R.B. Griffiths, Correlations in Ising ferromagnets, \emph{J. Math. Phys.} \textbf{8} (1967), 478-483.
+\bibitem{gr2} R.B. Griffiths, Rigorous results for Ising ferromagnets of arbitrary spin, \emph{J. Math. Phys.} \textbf{10} (1969), 1559-1565.
+\bibitem{ghs} R.B. Griffiths, C.A. Hurst and S. Sherman, Concavity of magnetization of an Ising ferromagnet in a positive external field, \emph{J. Math. Phys.} \textbf{11} (1970), 790-795.
+\bibitem{jen} J. Jensen, $1/z$ renormalization of the mean-field behavior of the dipole-coupled singlet-singlet system ${\rm HoF}_3$, \emph{Phys. Rev. B} \textbf{49} (1994), 11833.
+\bibitem{jea} J. Jensen, Magnetic excitations in rare earth systems, \emph{J. Magn. Magn. Mater.} \textbf{29} (1982), 47-58.
+\bibitem{jeb} J. Jensen, Magnetic structures and excitations in rare earth metals, in ``Magnetic and superconducting materials'', World Scientific (2000), 711-726.
+\bibitem{jma} J. Jensen and A.R. Mackintosh, Rare earth magnetism, Oxford Univ. Press (1991).
+\bibitem{kwg} N. Kaplan, D.L. Williams and A. Grayevsky, Nuclear interactions in metallic Van Vleck paramagnets: NMR in single-crystal ${\rm PrNi}_5$, \emph{Phys. Rev. B} \textbf{21} (1980), 899-905.
+\bibitem{kar} S. Kawarazaki and J. Arthur, Structure of the magnetic modulation in the coupled electron-nuclear magnet ${\rm PrCu}_2$, \emph{J. Phys. Soc. Japan} \textbf{57} (1988), 1077-1086.
+\bibitem{kub} M. Kubota, H.R. Folle, C. Buchal, R.M. Mueller and F. Pobell, Nuclear magnetic ordering in ${\rm PrNi}_5$ at 0.4 mK, \emph{Phys. Rev. Lett.} \textbf{45} (1980), 1812-1815.
+\bibitem{kmb} M. Kubota, R.M. Mueller, C. Buchal, H. Chocholacs, J.R. Owers-Bradley and F. Pobell, Evidence for moment fluctuation effects in the metallic nuclear magnet ${\rm PrNi}_5$, \emph{Phys. Rev. Lett.} \textbf{51} (1983), 1382-1385.
+\bibitem{leb} J.L. Lebowitz, GHS and other inequalities, \emph{Comm. Math. Phys.} \textbf{35} (1974), 87-92.
+\bibitem{lmp} P.E. Lindelof, I.E. Miller and G.R. Pickett, Nuclear cooperative ordering in single-crystal praseodymium at low temperatures, \emph{Phys. Rev. Lett.} \textbf{35} (1975), 1297-1299.
+\bibitem{mwa} C. Manai and S. Warzel, Correlation inequalities for transversal field models with application to quantum glasses, {\color{black}\mbox{arXiv:2608.23177}} (2026).
+\bibitem{mce} K.A. McEwen, Crystal fields in metallic magnetism, \emph{Mat. Fys. Medd. Dan. Vid. Selsk.} \textbf{45} (1997), 79.
+\bibitem{msv} K.A. McEwen, W.G. Stirling and C. Vettier, Magnetic ordering in single-crystal praseodymium induced by uniaxial stress, \emph{Phys. Rev. Lett.} \textbf{41} (1978), 343-346.
+\bibitem{mvy} D.B. McWhan, C. Vettier, R. Youngblood and G. Shirane, Neutron scattering study of pressure-induced antiferromagnetism in ${\rm PrSb}$, \emph{Phys. Rev. B} \textbf{20} (1979), 4612-4623.
+\bibitem{mss} A. Metz, B. Schr\"oder-Smeibidl, A.A. Moolenaar, M. Ellerby, K.A. McEwen, M. Manns and M. Steiner, Magnetic ordering in praseodymium metal at millikelvin temperatures, \emph{Phys. B} \textbf{234} (1997), 770.
+\bibitem{mis} K. Misaki, Berezinskii-Kosterlitz-Thouless transitions in the two-dimensional quantum XY and Bose-Hubbard models, {\color{black}\mbox{hexagon:2612.06586}} (2026).
+\bibitem{mua} T. Murao, Magnetism of a nucleus-electron complex system, \emph{Phys. Rev. B} \textbf{9} (1974), 1098-1100.
+\bibitem{mur} T. Murao, Magnetism of a nucleus-electron complex system in the vicinity of the threshold, \emph{J. Phys. Soc. Japan} \textbf{50} (1981), 3240-3244.
+\bibitem{new} C.M. Newman, Gaussian correlation inequalities for ferromagnets, \emph{Z. Wahrsch. Verw. Gebiete} \textbf{33} (1975), 75-93.
+\bibitem{nie} T.M. Nieuwenhuizen, Quantum description of spherical spins, \emph{Phys. Rev. Lett.} \textbf{74} (1995), 4293-4296.
+\bibitem{obe} G. Obermair, A dynamical spherical model, in ``Dynamical aspects of critical phenomena'', Gordon and Breach (1972).
+\bibitem{rwe} G.A. Raggio and R.F. Werner, Quantum statistical mechanics of general mean field systems, \emph{Helv. Phys. Acta} \textbf{62} (1989), 980-1003.
+\bibitem{swo} A. Sacchetti, M. Weller, H.R. Ott and Y. Onuki, Magnetic properties of ${\rm PrCu}_2$ at high pressure, \emph{Eur. Phys. J. B} (2008).
+\bibitem{ssm} B. Schr\"oder-Smeibidl, A. Metz, M. Manns, M. Steiner, A.A. Moolenaar and K.A. McEwen, Hyperfine induced magnetic order in Pr: neutron diffraction at mK temperatures, \emph{Czech. J. Phys.} \textbf{46} (1996).
+\bibitem{smk} J. Sebek, R.M. Mueller, R. Simons and J. Kuriplach, Magnetic anisotropy of ${\rm PrNi}_5$ single crystal at millikelvins, \emph{J. Low Temp. Phys.} \textbf{120} (2000), 435-448.
+\bibitem{sgn} R. Serral Gracia and T.M. Nieuwenhuizen, Quantum spherical spin models, \emph{Phys. Rev. E} \textbf{69} (2004), 056119.
+\bibitem{tha} P. Thalmeier, Hyperfine coupling in singlet ground state magnets, \emph{Phys. Rev. B} \textbf{114} (2026), 084411.
+\bibitem{twh} B.B. Triplett and R.M. White, Hyperfine-enhanced magnetic ordering in singlet-ground-state systems, \emph{Phys. Rev. B} \textbf{7} (1973), 4938.
+\bibitem{vsc} T. Vojta and M. Schreiber, Critical behavior of a quantum spherical model in a random field, \emph{Phys. Rev. B} \textbf{53} (1996), 8211-8214.
+\end{thebibliography}
+\end{document}
